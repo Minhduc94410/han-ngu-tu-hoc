@@ -170,3 +170,6 @@ form.onsubmit = async event => {
   }
 };
 window.addEventListener('pagehide', () => { byId('token').value = ''; });
+form.querySelector('fieldset').disabled = false;
+report('');
+showPreview();

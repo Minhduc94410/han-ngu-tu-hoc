@@ -42,7 +42,7 @@
   <form autocomplete="off">
     <h1>Đăng tài liệu JSON</h1>
     <p>Tệp sẽ được công khai trong kho GitHub <strong>han-ngu-tu-hoc</strong>. Vercel tự cập nhật ứng dụng sau khi đăng.</p>
-    <fieldset>
+    <fieldset disabled>
       <div class="pair">
         <div><label for="root">Kho học liệu</label>
           <select id="root">
@@ -62,7 +62,7 @@
       <small><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Tạo token</a> cho repo này với quyền Contents → Read and write. Token chỉ gửi đến GitHub.</small>
       <button type="submit">Đăng lên GitHub và triển khai</button>
     </fieldset>
-    <div id="status" role="status" aria-live="polite"></div>
+    <div id="status" role="status" aria-live="polite">Đang tải công cụ đăng tài liệu…</div>
     <div id="result"></div>
   </form>
 </main>

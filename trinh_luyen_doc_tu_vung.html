@@ -14,6 +14,7 @@
     document.documentElement.dataset.theme = readerTheme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
   </script>
   <style>
+    [hidden] { display: none !important; }
     :root {
       --bg: #f6f4ef;
       --surface: #ffffff;
@@ -737,6 +738,8 @@
       .chunk-pill { font-size: 1.15rem; }
     }
   </style>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icons/180.png">
 </head>
 <body>
 
@@ -748,6 +751,10 @@
         <p>Bấm thẳng vào <strong>từng chữ Hán</strong> để nghe âm đơn, hoặc bấm <strong>➕ Nạp từ mới</strong> (dán văn bản hoặc JSON).</p>
       </div>
       <div class="controls">
+      <button type="button" id="libraryButton" hidden>Kho từ vựng</button>
+      <button type="button" id="studioButton" hidden>Không gian học tập</button>
+      <button type="button" id="installApp" hidden>Cài ứng dụng</button>
+      <button type="button" id="updateApp" hidden>Cập nhật ứng dụng</button>
         <button class="warm-btn" onclick="openImportDrawer('json')">➕ Nạp từ mới</button>
         <button id="btnAutoPlay" class="primary" onclick="toggleAutoPlay()">▶ Đọc nối tiếp</button>
         <button id="btnRepeat" onclick="cycleRepeat()" title="Chuyển chế độ lặp: 1 lần -> 2 lần -> 3 lần">🔁 Lặp: 1x</button>
@@ -1179,6 +1186,7 @@ function parseJsonAndApply(appendMode = false) {
   }
 
   if (appendMode && currentDeckKey && allDecks[currentDeckKey]) {
+    allDecks[currentDeckKey].edited = true;
     const existing = allDecks[currentDeckKey];
     const maxCluster = existing.vocab.reduce((m, v) => Math.max(m, v.cluster || 1), 0);
     vocabList.forEach((v, i) => {
@@ -1318,6 +1326,7 @@ function parseTextAndApply(appendMode = false) {
   }
 
   if (appendMode && currentDeckKey && allDecks[currentDeckKey]) {
+    allDecks[currentDeckKey].edited = true;
     const existing = allDecks[currentDeckKey];
     const maxCluster = existing.vocab.reduce((m, v) => Math.max(m, v.cluster || 1), 0);
     parsedItems.forEach(it => {
@@ -1365,6 +1374,7 @@ function addCustomChunkSentence() {
     full: full,
     vi: "Câu tự nhập luyện đọc cắt cụm"
   };
+  allDecks[currentDeckKey].edited = true;
   allDecks[currentDeckKey].chunks.unshift(newRow);
   loadDeckIntoState(currentDeckKey);
   saveStorage();
@@ -1423,6 +1433,35 @@ function restoreDecks(data) {
   showToast("Đã khôi phục " + count + " bộ từ.");
 }
 
+window.openLesson = (data, entry) => {
+  const existingKey = Object.keys(allDecks).find(key => allDecks[key].lessonId === entry.id);
+  if (existingKey && allDecks[existingKey].version === entry.contentHash) {
+    loadSavedDeck(existingKey);
+    return true;
+  }
+  if (existingKey && !confirm("Cập nhật bộ từ trong kho? Các chỉnh sửa trong bộ này sẽ được giữ ở một bản riêng.")) {
+    loadSavedDeck(existingKey);
+    return true;
+  }
+  const vocab = normalizeVocabArray(Array.isArray(data) ? data : data.vocab || data.words || []);
+  const chunks = normalizeChunksArray(data.chunks);
+  if (!vocab.length && !chunks.length) throw new Error("Bộ từ trống.");
+  const decks = { ...allDecks };
+  if (existingKey) {
+    const old = decks[existingKey];
+    if (old.edited) {
+      decks[existingKey] = { title: old.title + " (cá nhân)", vocab: old.vocab, chunks: old.chunks };
+    } else delete decks[existingKey];
+  }
+  const key = "deck_" + Date.now();
+  decks[key] = { title: entry.title, vocab, chunks, lessonId: entry.id, version: entry.contentHash };
+  localStorage.setItem(STORAGE_KEY, JSON.stringify({ activeKey: key, decks }));
+  stopAllPlayback();
+  allDecks = decks;
+  loadDeckIntoState(key);
+  return true;
+};
+
 function importDeckJSON(event) {
   const file = event.target.files[0];
   if (!file) return;
@@ -1467,7 +1506,7 @@ function showToast(msg) {
 function populateVoices() {
   const select = document.getElementById("voiceSelect");
   const voices = window.speechSynthesis.getVoices();
-  const zhVoices = voices.filter(v => v.lang.toLowerCase().includes("zh"));
+  const zhVoices = voices.filter(v => v.lang.toLowerCase().includes("zh")).sort((a, b) => Number(b.localService) - Number(a.localService));
   select.innerHTML = "";
 
   if (zhVoices.length === 0) {
@@ -1507,12 +1546,13 @@ if ("speechSynthesis" in window) {
   window.speechSynthesis.onvoiceschanged = populateVoices;
 }
 
+let activeUtterance = null;
 function speakText(text, customRate = null, onEndCallback = null) {
   if (!("speechSynthesis" in window)) {
     showToast("⚠️ Trình duyệt này không hỗ trợ đọc giọng nói.");
     return;
   }
-  window.speechSynthesis.cancel();
+  endReading();
   const utter = new SpeechSynthesisUtterance(text);
   utter.lang = "zh-CN";
   if (selectedVoice) utter.voice = selectedVoice;
@@ -1521,10 +1561,22 @@ function speakText(text, customRate = null, onEndCallback = null) {
 
   showToast(`🔊 Đang đọc: ${text} (${utter.rate}x)`);
 
-  utter.onend = () => { if (onEndCallback) onEndCallback(); };
-  utter.onerror = () => { if (onEndCallback) onEndCallback(); };
+  activeUtterance = utter;
+  window.studyAudio?.onSpeechStart();
+  utter.onend = utter.onerror = () => {
+    if (utter !== activeUtterance) return;
+    activeUtterance = null;
+    window.studyAudio?.onSpeechEnd();
+    onEndCallback?.();
+  };
+  try { window.speechSynthesis.speak(utter); }
+  catch { utter.onerror(); }
+}
 
-  window.speechSynthesis.speak(utter);
+function endReading() {
+  if (activeUtterance) window.studyAudio?.onSpeechEnd();
+  activeUtterance = null;
+  window.speechSynthesis?.cancel();
 }
 
 function highlightCard(id) {
@@ -1541,7 +1593,7 @@ function highlightCard(id) {
 function stopAllPlayback() {
   isAutoPlaying = false;
   singlePlayToken++;
-  window.speechSynthesis?.cancel();
+  endReading();
   const btn = document.getElementById("btnAutoPlay");
   btn.textContent = "▶ Đọc nối tiếp";
   btn.classList.remove("playing");
@@ -1724,7 +1776,7 @@ function escapeHtml(str) {
 
 function safeJsStr(str) {
   if (!str) return "";
-  return String(str).replace(/\\/g, "\\\\").replace(/'/g, "\\'");
+  return escapeHtml(JSON.stringify(String(str)).slice(1, -1).replace(/'/g, "\\'"));
 }
 
 function renderVocab(filter = "all") {
@@ -1813,9 +1865,9 @@ function renderVocab(filter = "all") {
               ${tradHtml}
             </div>
             <div class="audio-actions">
-              <button class="icon-btn" title="Đọc cả từ" onclick="playWord(${item.id})">🔊</button>
-              <button class="icon-btn" title="Đọc lặp 3 lần liên tiếp" onclick="playWord(${item.id}, null, 3)">3x</button>
-              <button class="icon-btn slow" title="Đọc chậm 0.6x" onclick="playWord(${item.id}, 0.6)">🐢</button>
+              <button class="icon-btn" title="Đọc cả từ" onclick="playWord(${escapeHtml(JSON.stringify(item.id))})">🔊</button>
+              <button class="icon-btn" title="Đọc lặp 3 lần liên tiếp" onclick="playWord(${escapeHtml(JSON.stringify(item.id))}, null, 3)">3x</button>
+              <button class="icon-btn slow" title="Đọc chậm 0.6x" onclick="playWord(${escapeHtml(JSON.stringify(item.id))}, 0.6)">🐢</button>
             </div>
           </div>
           ${metaBadges ? `<div class="meta-row">${metaBadges}</div>` : ""}
@@ -1872,6 +1924,7 @@ function renderChunks() {
 }
 
 document.addEventListener("keydown", (e) => {
+  if (document.querySelector("dialog[open]") || e.target.closest?.("#music-dock")) return;
   const tag = document.activeElement.tagName;
   if (e.code === "Space" && tag !== "BUTTON" && tag !== "SELECT" && tag !== "INPUT" && tag !== "TEXTAREA") {
     e.preventDefault();
@@ -1884,5 +1937,12 @@ document.addEventListener("visibilitychange", () => {
 });
 initStorage();
 </script>
+<script>
+window.studyApp = "reader";
+if (location.protocol !== "file:") document.getElementById("libraryButton").hidden = false;
+</script>
+<script src="scripts/studio.js"></script>
+<script src="scripts/audio.js"></script>
+<script src="scripts/library.js"></script>
 </body>
 </html>

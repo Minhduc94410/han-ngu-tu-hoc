@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3e8">
+  <title>Học Trung · 汉语</title>
+  <script>
+    const root = document.documentElement;
+    const themeKey = "hoctrung-home-theme";
+    let saved;
+    try { saved = localStorage.getItem(themeKey); } catch {}
+    root.dataset.theme = saved || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  </script>
+  <style>
+    * { box-sizing: border-box }
+    :root {
+      color-scheme: light;
+      --paper: #f7f3e8;
+      --ink: #172f2a;
+      --lake: url("assets/2.webp");
+      --line: #b5945866;
+      --brush: KaiTi, STKaiti, DFKai-SB, "Noto Serif CJK SC", serif;
+    }
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --paper: #111f25;
+      --ink: #f9f4e2;
+      --lake: url("assets/7.webp");
+    }
+    body {
+      margin: 0;
+      min-height: 100svh;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Segoe UI", system-ui, sans-serif;
+    }
+    header, nav, blockquote { width: min(88%, 1120px); margin-inline: auto }
+    header, h1, button, .cta, .mark { display: flex; align-items: center }
+    header { justify-content: space-between; padding-block: 22px; border-bottom: 1px solid var(--line) }
+    h1 { margin: 0; gap: 13px; font: bold clamp(26px, 3vw, 34px)/1 Georgia, serif; letter-spacing: -.04em }
+    .seal {
+      display: inline-block;
+      writing-mode: vertical-rl;
+      background: #a63d2f;
+      color: #fff7e7;
+      padding: 5px;
+      border-radius: 5px 3px 4px 2px;
+      outline: 1px solid #f2deba;
+      outline-offset: -3px;
+      font: 21px/1 var(--brush);
+      transform: rotate(-4deg);
+    }
+    button {
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      width: 46px;
+      height: 46px;
+      background: transparent;
+      color: inherit;
+      justify-content: center;
+      cursor: pointer;
+    }
+    button:hover { border-color: currentColor }
+    button span {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      box-shadow: inset 6px -4px 0 0 currentColor;
+    }
+    [data-theme="dark"] button span {
+      width: 14px;
+      height: 14px;
+      background: currentColor;
+      box-shadow: none;
+      outline: 2px dashed;
+      outline-offset: 3px;
+    }
+    .landscape {
+      background: linear-gradient(90deg, var(--paper) 17%, transparent 69%),
+        linear-gradient(0deg, var(--paper), transparent 20% 90%, var(--paper)),
+        var(--lake) right 38% / 84% auto no-repeat;
+      display: grid;
+      align-items: center;
+      min-height: clamp(365px, 51vh, 610px);
+      padding-bottom: 48px;
+    }
+    blockquote { margin-block: 0 }
+    .verse {
+      font: 500 clamp(37px, 4.35vw, 64px)/1.32 var(--brush);
+      letter-spacing: .07em;
+      text-shadow: 0 0 20px var(--paper);
+    }
+    .translation { margin: 15px 0 0; font: italic clamp(18px, 1.55vw, 23px)/1.52 Georgia, serif }
+    nav {
+      margin-top: -54px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+      padding-bottom: 40px;
+    }
+    a {
+      --accent: #174c3c;
+      --art: url("assets/3.webp");
+      position: relative;
+      color: #fffdf5;
+      background: var(--accent);
+      overflow: hidden;
+      text-decoration: none;
+      padding: clamp(22px, 3vw, 38px);
+      border-radius: 16px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 14px 30px #1c261312;
+    }
+    a + a { --accent: #893528; --art: url("assets/4.webp") }
+    a::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, var(--accent) 33%, transparent), var(--art) right center / cover;
+      mix-blend-mode: multiply;
+      pointer-events: none;
+      opacity: .57;
+    }
+    a > * { position: relative }
+    a:focus-visible, button:focus-visible { outline: 3px solid var(--ink); outline-offset: 5px }
+    .mark { gap: 18px; font: 17px/1 var(--brush); letter-spacing: .13em; color: #fae5bc }
+    .mark b { color: #fffdf5; font: 56px/.95 var(--brush); letter-spacing: 0 }
+    h2 { margin: 20px 0 6px; font: 600 clamp(24px, 2.35vw, 32px)/1.25 Georgia, serif; letter-spacing: -.03em }
+    a p { flex: 1; font-size: 16px; line-height: 1.6; margin: 0; max-width: 32ch }
+    .cta { margin-top: 23px; padding-top: 15px; border-top: 1px solid #fff4da59; justify-content: space-between; font-weight: 600 }
+    .cta::after { content: "→"; font: 26px/1 Georgia, serif }
+    @media (prefers-reduced-motion: no-preference) {
+      a, .cta::after { transition: transform .2s }
+      a:hover { transform: translateY(-4px) }
+      a:hover .cta::after { transform: translateX(5px) }
+    }
+    @media (max-width: 800px) {
+      header { padding-block: 13px }
+      .landscape {
+        min-height: 325px;
+        background-size: auto, auto, auto 100%;
+        background-image: linear-gradient(90deg, var(--paper) 10%, transparent 90%),
+          linear-gradient(0deg, var(--paper), transparent 20% 87%, var(--paper)), var(--lake);
+        padding-bottom: 26px;
+      }
+      .verse { font-size: clamp(26px, 5vw, 37px) }
+      .translation { font-size: 17px; text-shadow: 0 0 6px var(--paper), 0 0 8px var(--paper) }
+      nav { margin-top: -24px; gap: 15px }
+    }
+    @media (max-width: 650px) {
+      nav { grid-template-columns: 1fr }
+      .landscape { min-height: 265px; background-position: center, center, 73% center }
+      .mark b { font-size: 42px }
+      h2 { margin-top: 12px }
+      a p { max-width: none; font-size: 15px }
+      h2 { font-size: clamp(20px, 6vw, 24px); }
+      .cta { margin-top: 15px; padding-top: 12px }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1><span class="seal" lang="zh">汉语</span>Học Trung</h1>
+    <button type="button" aria-label="Chế độ tối"><span aria-hidden="true"></span></button>
+  </header>
+  <main>
+    <div class="landscape">
+      <blockquote>
+        <div class="verse" lang="zh">学而时习之，<br>不亦说乎？</div>
+        <p class="translation">Học rồi thường xuyên ôn tập,<br>chẳng phải là một niềm vui sao?</p>
+      </blockquote>
+    </div>
+    <nav aria-label="Chọn ứng dụng">
+      <a href="https://han-ngu-luyen-doc.vercel.app/" target="_blank" rel="noopener">
+        <div class="mark" lang="zh"><b>读</b>听读 · 词汇</div>
+        <h2>Luyện đọc từ vựng</h2>
+        <p>Luyện phát âm, nghe từng chữ và đọc theo cụm.</p>
+        <span class="cta">Bắt đầu luyện đọc</span>
+      </a>
+      <a href="https://han-ngu-kiem-tra.vercel.app/" target="_blank" rel="noopener">
+        <div class="mark" lang="zh"><b>考</b>练习 · 测试</div>
+        <h2>Kiểm tra tiếng Trung</h2>
+        <p>Làm bài kiểm tra, luyện tập và củng cố kiến thức.</p>
+        <span class="cta">Bắt đầu làm bài</span>
+      </a>
+    </nav>
+  </main>
+  <script>
+    const toggle = document.querySelector("button");
+    function updateTheme() {
+      const dark = root.dataset.theme === "dark";
+      toggle.setAttribute("aria-pressed", String(dark));
+      toggle.title = dark ? "Chuyển sang chế độ sáng" : "Chuyển sang chế độ tối";
+      document.querySelector('meta[name="theme-color"]').content = dark ? "#111f25" : "#f7f3e8";
+    }
+    toggle.onclick = () => {
+      root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+      updateTheme();
+      try { localStorage.setItem(themeKey, root.dataset.theme); } catch {}
+    };
+    updateTheme();
+  </script>
+</body>
+</html>

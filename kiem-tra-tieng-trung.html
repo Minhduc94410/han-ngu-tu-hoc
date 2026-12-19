@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Trình Kiểm Tra Tiếng Trung v3.5 — Xáo Trộn, Ban Đêm, Focus Mode, Nghe &amp; Đọc Hiểu Sâu</title>
+  <title>Trình Kiểm Tra Tiếng Trung · Học Trung 4.1</title>
   <meta name="theme-color" content="#0f766e" />
   <meta name="apple-mobile-web-app-title" content="Kiểm tra" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect fill='%230f766e' width='64' height='64' rx='14'/%3E%3Ctext x='10' y='48' font-size='44' fill='white'%3E考%3C/text%3E%3C/svg%3E" />
@@ -18,6 +18,7 @@
     })();
   </script>
   <style>
+    [hidden] { display: none !important; }
     :root {
       color-scheme: light;
       --bg: #f3f7f6;
@@ -1184,6 +1185,8 @@
     }
     .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
   </style>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icons/180.png">
 </head>
 <body>
 
@@ -1199,6 +1202,10 @@
       <button id="btnView" title="Chuyển giữa xem Từng câu và Danh sách">Xem: Từng câu</button>
       <button id="btnTheme" class="with-icon" type="button" title="Chuyển giữa chế độ ban ngày và ban đêm" aria-pressed="false">Ban đêm</button>
       <button id="btnDrawer">Từ vựng &amp; Ngữ pháp</button>
+      <button type="button" id="libraryButton" hidden>Kho đề</button>
+      <button type="button" id="studioButton" hidden>Không gian học tập</button>
+      <button type="button" id="installApp" hidden>Cài ứng dụng</button>
+      <button type="button" id="updateApp" hidden>Cập nhật ứng dụng</button>
       <button id="btnImport" class="primary" title="Nạp đề hoặc khôi phục bản sao lưu">Nạp JSON</button>
       <button id="btnBackup" type="button" title="Tải đề, bài làm và dấu trang">Sao lưu bài làm</button>
       <button id="btnGrade">Nộp / Chấm bài</button>
@@ -1907,6 +1914,7 @@ function stopSpeech(reRenderBtn = false) {
   if ("speechSynthesis" in window) {
     try { window.speechSynthesis.cancel(); } catch (e) {}
   }
+  if (speakingInfo) window.studyAudio?.onSpeechEnd();
   const had = !!speakingInfo;
   speakingInfo = null;
   if (reRenderBtn && had) updateSpeechButtonsDOM();
@@ -1978,26 +1986,23 @@ function speakText(text, rate, key, mode) {
   utter.lang = "zh-CN";
   utter.rate = rate;
   const voices = window.speechSynthesis.getVoices() || [];
-  const zhVoice = voices.find(v => /zh[-_]CN/i.test(v.lang)) || voices.find(v => /^zh/i.test(v.lang));
+  const zhVoice = voices.find(v => v.localService && /^zh/i.test(v.lang)) || voices.find(v => /zh[-_]CN/i.test(v.lang)) || voices.find(v => /^zh/i.test(v.lang));
   if (zhVoice) utter.voice = zhVoice;
 
-  speakingInfo = { key, mode };
+  const speech = { key, mode };
+  speakingInfo = speech;
   updateSpeechButtonsDOM();
-  utter.onend = () => {
-    if (speakingInfo && speakingInfo.key === key && speakingInfo.mode === mode) {
-      speakingInfo = null;
-      updateSpeechButtonsDOM();
-    }
-  };
-  utter.onerror = () => {
+  window.studyAudio?.onSpeechStart();
+  utter.onend = utter.onerror = () => {
+    if (speakingInfo !== speech) return;
     speakingInfo = null;
+    window.studyAudio?.onSpeechEnd();
     updateSpeechButtonsDOM();
   };
   try {
     window.speechSynthesis.speak(utter);
   } catch (e) {
-    speakingInfo = null;
-    updateSpeechButtonsDOM();
+    utter.onerror();
     showToast("Không thể phát âm thanh trên trình duyệt này.");
   }
 }
@@ -3114,6 +3119,7 @@ document.querySelectorAll(".filters [data-filter]").forEach(btn => {
 
 /* Keyboard Shortcuts */
 document.addEventListener("keydown", (e) => {
+  if (document.querySelector("dialog[open]") || e.target.closest?.("#music-dock")) return;
   if (e.ctrlKey || e.metaKey || e.altKey) return;
   const openBackdrop = document.querySelector(".modal-backdrop.open");
   if (openBackdrop) {
@@ -3242,12 +3248,20 @@ function cleanJsonInput(raw) {
   return s;
 }
 
-window.applyImportedJson = () => {
+window.openLesson = data => {
+  if (hasDeckContent(state.data) && !confirm("Mở đề này sẽ thay thế bài hiện tại. Hãy sao lưu trước nếu cần. Tiếp tục?")) return false;
+  window.applyImportedJson(data);
+  const message = document.getElementById("importError").textContent;
+  if (message) throw new Error(message);
+  return true;
+};
+
+window.applyImportedJson = (lesson) => {
   const errEl = document.getElementById("importError");
   errEl.textContent = "";
   try {
     const cleaned = cleanJsonInput(document.getElementById("jsonInput").value);
-    const input = JSON.parse(cleaned);
+    const input = lesson ?? JSON.parse(cleaned);
     const restoring = input?.format === "kiem-tra-v1";
     const parsed = restoring ? input.state?.data : input;
     if (!Array.isArray(parsed?.questions) || (!restoring && !parsed.questions.length)) {
@@ -3321,7 +3335,7 @@ window.applyImportedJson = () => {
     state = restoring ? migrateState(input.state) : createStateWithData(parsed, state.mode, state.viewMode);
     try {
       renderQuiz();
-      if (restoring) localStorage.setItem(STORE_KEY, JSON.stringify(state));
+      if (restoring || lesson) localStorage.setItem(STORE_KEY, JSON.stringify(state));
       else saveState();
     } catch (error) {
       state = previous;
@@ -3362,7 +3376,7 @@ function renderRefDrawer() {
 
   document.getElementById("refVocabPane").innerHTML = vocab.length
     ? `<table class="ref-table"><thead><tr><th>Từ</th><th>Pinyin / Hán-Việt</th><th>Nghĩa</th><th>Bẫy cần né</th></tr></thead><tbody>` +
-      vocab.map(v => `<tr><td class="zh"><strong>${esc(v.word)}</strong>${v.trad && v.trad !== v.word ? `<br><small style="color:var(--muted)">${esc(v.trad)}</small>` : ""}</td><td>${esc(v.pinyin || "")}${v.twNote ? `<br><small>${esc(v.twNote)}</small>` : ""}<br><small style="color:var(--muted)">${esc(v.hanviet || "")}</small></td><td>${esc(v.meaning || "")}</td><td>${esc(v.trap || "")}</td></tr>`).join("") +
+      vocab.map(v => `<tr><td class="zh"><strong>${esc(v.word)}</strong>${v.trad && v.trad !== v.word ? `<br><small style="color:var(--muted)">${esc(v.trad)}</small>` : ""}</td><td class="q-pinyin">${esc(v.pinyin || "")}${v.twNote ? `<br><small>${esc(v.twNote)}</small>` : ""}<br><small style="color:var(--muted)">${esc(v.hanviet || "")}</small></td><td>${esc(v.meaning || "")}</td><td>${esc(v.trap || "")}</td></tr>`).join("") +
       `</tbody></table>`
     : `<p style="color:var(--muted)">Đề này chưa có bảng từ vựng cốt lõi.</p>`;
 
@@ -3395,5 +3409,12 @@ if (window.matchMedia) {
 
 renderQuiz();
 </script>
+<script>
+window.studyApp = "quiz";
+if (location.protocol !== "file:") document.getElementById("libraryButton").hidden = false;
+</script>
+<script src="scripts/studio.js"></script>
+<script src="scripts/audio.js"></script>
+<script src="scripts/library.js"></script>
 </body>
 </html>

@@ -1,6 +1,7 @@
 (() => {
   const app = window.studyApp;
   const quiz = app === "quiz";
+  const label = value => quiz ? displayHanzi(value) : value;
   const folder = quiz ? "json_dekiemtra" : "json_tuvung";
   const indexPath = "/" + folder + "/index.json";
   const cacheName = "hoc-trung-library-" + app + "-v1";
@@ -97,7 +98,7 @@
       }
     }
     category.replaceChildren(new Option("Tất cả thư mục", ""));
-    for (const name of folders) category.add(new Option(name, name));
+    for (const name of folders) category.add(new Option(label(name), name));
     if (folders.has(selected)) category.value = selected;
     render();
   }
@@ -108,7 +109,8 @@
     const list = document.createDocumentFragment();
     for (const entry of items) {
       if (category.value && !(entry.category + "/").startsWith(category.value + "/")) continue;
-      if (!(entry.title + " " + entry.source).toLocaleLowerCase("vi").includes(query)) continue;
+      const text = entry.title + " " + entry.source;
+      if (query && !(text + " " + label(text)).toLocaleLowerCase("vi").includes(query)) continue;
 
       const row = document.createElement("div");
       row.className = "lib-row";
@@ -116,8 +118,8 @@
       const count = entry.itemCount + (quiz ? " câu" : " từ");
       const chunks = entry.chunkCount ? " · " + entry.chunkCount + " câu" : "";
       const state = available.has(entry.path) ? "Đã tải offline" : "Chưa tải";
-      info.append(element("strong", entry.title));
-      if (entry.category) info.append(element("small", entry.category));
+      info.append(element("strong", label(entry.title)));
+      if (entry.category) info.append(element("small", label(entry.category)));
       info.append(element("small", count + chunks + " · " + state));
       const open = element("button", quiz ? "Làm bài" : "Mở bộ từ");
       open.className = "primary";
@@ -291,8 +293,8 @@
   }
 
   button.addEventListener("click", () => {
+    updateItems(items);
     dialog.showModal();
-    render();
   });
   dialog.addEventListener("keydown", event => event.stopPropagation());
   find("#libraryClose").onclick = () => dialog.close();

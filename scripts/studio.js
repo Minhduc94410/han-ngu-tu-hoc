@@ -30,7 +30,7 @@
     body.studyPaper .card.is-speaking { background:var(--warm-light); }
     body.studyQuiet :is(.subtitle,.badges,.title-group p,.kbd-tip) { display:none }
     body.studyQuiet header { position:static }
-    body.studyQuiet .study-line button:not(#btnAutoPlay,#btnGrade,#btnDrawer), body.studyQuiet #voiceSelect { display:none }
+    body.studyQuiet .study-line button:not(#btnAutoPlay,#btnGrade,#btnDrawer,#btnTraditional), body.studyQuiet #voiceSelect { display:none }
     body.studyQuiet .cluster-tabs button { display:inline-flex !important; }
     #studioDialog {
       width:min(450px,100vw); height:100dvh; max-height:100dvh; max-width:100vw;

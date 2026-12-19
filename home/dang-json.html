@@ -39,7 +39,7 @@
 <body>
 <main>
   <a href="./">← Học Trung</a>
-  <form autocomplete="off">
+  <form autocomplete="on" method="post">
     <h1>Đăng tài liệu JSON</h1>
     <p>Tệp sẽ được công khai trong kho GitHub <strong>han-ngu-tu-hoc</strong>. Vercel tự cập nhật ứng dụng sau khi đăng.</p>
     <fieldset disabled>
@@ -58,8 +58,14 @@
       <input id="file" type="file" accept=".json,application/json" required>
       <p id="preview" role="status"></p>
       <label for="token">Token GitHub</label>
-      <input type="password" id="token" autocomplete="off" required spellcheck="false" placeholder="Dán token cho lần đăng này">
-      <small><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Tạo token</a> cho repo này với quyền Contents → Read and write. Token chỉ gửi đến GitHub.</small>
+      <input type="hidden" name="username" autocomplete="username" value="Minhduc94410">
+      <input type="password" id="token" name="password" autocomplete="current-password" required spellcheck="false" placeholder="Tự điền hoặc dán token GitHub">
+      <small>Lưu token dưới dạng mật khẩu cho <strong>hoctrung.vercel.app</strong> trong trình quản lý mật khẩu để tự điền trên các thiết bị của bạn.</small>
+      <details>
+        <summary>Cách lưu một lần</summary>
+        <p>Trong trình quản lý mật khẩu, thêm mục cho https://hoctrung.vercel.app với tên Minhduc94410. Dán token vào ô mật khẩu, lưu vào tài khoản đồng bộ rồi chọn mục này khi đăng tài liệu.</p>
+        <small><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Tạo token</a> cho repo này với quyền Contents → Read and write.</small>
+      </details>
       <button type="submit">Đăng lên GitHub và triển khai</button>
     </fieldset>
     <div id="status" role="status" aria-live="polite">Đang tải công cụ đăng tài liệu…</div>

@@ -42,7 +42,10 @@ async function github(path, token, body) {
   }
   const response = await fetch('https://api.github.com/repos/' + repo + path, options);
   if (!response.ok) {
-    if (response.status === 401) throw Error('Token không hợp lệ hoặc đã hết hạn.');
+    if (response.status === 401) {
+      if (token) byId('token').value = '';
+      throw Error('Token không hợp lệ hoặc đã hết hạn. Hãy cập nhật token đã lưu.');
+    }
     if (response.status === 403 || response.status === 404) throw Error('Kiểm tra quyền truy cập repo và giới hạn GitHub API.');
     if ([409,422].includes(response.status)) throw Error('Kiểm tra lại đường dẫn. Tệp có thể vừa thay đổi trên GitHub.');
     throw Error('GitHub trả về lỗi ' + response.status + '.');
@@ -156,7 +159,6 @@ form.onsubmit = async event => {
       branch:'main', content:base64(text), sha:existing?.sha, message:(existing ? 'Cập nhật ' : 'Thêm ') + path
     });
     commit = result.commit.sha;
-    byId('token').value = '';
     const project = apps[root.value];
     link('Xem commit', 'https://github.com/' + repo + '/commit/' + commit);
     link('Mở ứng dụng', 'https://' + project + '.vercel.app/');
@@ -165,7 +167,6 @@ form.onsubmit = async event => {
   } catch (error) {
     report(commit ? 'Đã ghi tệp. Hãy xem trạng thái Vercel trong commit.' : error.message, !commit);
   } finally {
-    byId('token').value = '';
     fields.disabled = false;
   }
 };

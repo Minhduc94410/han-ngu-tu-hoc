@@ -217,24 +217,6 @@
     .zh { font-family: var(--zh-font); letter-spacing: 0.02em; }
 
     /* Header */
-    .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: var(--topbar-bg);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--border);
-      padding: 12px 20px;
-    }
-    .topbar-inner {
-      max-width: 1120px;
-      margin: 0 auto;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      align-items: center;
-      justify-content: space-between;
-    }
     .brand h1 {
       margin: 0;
       font-size: 1.12rem;
@@ -273,12 +255,6 @@
     .badge.scope { background: var(--scope-bg); color: var(--scope-text); }
     .badge.shuffled { background: var(--shuffle-bg); color: var(--shuffle-text); }
 
-    .actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
-      align-items: center;
-    }
     button, .btn {
       font: inherit;
       font-size: 0.82rem;
@@ -1184,38 +1160,146 @@
       text-align: center;
     }
     .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+    /* One page width for the title, controls and lesson. */
+    :root { --page-width: 1080px; --ui-font: "Segoe UI", system-ui, Arial, sans-serif; }
+    body, button, select, input { font-family: var(--ui-font); letter-spacing: normal; word-spacing: normal; }
+    body { --jade: var(--primary,var(--accent)); --muted-ui:var(--muted,var(--ink-muted)); }
+    main.container { max-width:var(--page-width); margin:24px auto 70px; padding:0 20px; }
+    .study-head { position:relative; z-index:40; background:var(--surface); border:1px solid var(--border);
+      border-radius:18px 18px 0 0; padding:18px 22px; }
+    .study-bar, .study-tools, .study-line, .study-name { display:flex; align-items:center; gap:8px; }
+    .study-bar { justify-content:space-between; gap:14px; }
+    .study-name { gap:12px; min-width:0; }
+    .study-name h1 { color:inherit; font:650 20px/1.35 var(--ui-font); margin:0; letter-spacing:normal; overflow-wrap:anywhere; }
+    .study-name .seal { flex:none; display:grid; place-items:center; height:42px; width:42px; border-radius:10px;
+      color:#fff8e8; font:26px/1 "KaiTi","DFKai-SB",serif; background:#934234; }
+    .study-tools { flex:none; }
+    .study-head :is(button,summary,select) { cursor:pointer; font:600 14px/1.35 var(--ui-font); letter-spacing:normal;
+      border-radius:9px; padding:9px 12px; min-height:38px; display:inline-flex; align-items:center; justify-content:center; gap:6px; white-space:nowrap; }
+    .study-head summary { list-style:none; background:transparent; border:1px solid var(--border); }
+    .study-head summary::-webkit-details-marker { display:none; }
+    .study-head summary::after { content:""; width:6px; height:6px; border:solid currentColor; border-width:0 1.5px 1.5px 0; transform:translateY(-2px) rotate(45deg); margin-left:4px; }
+    .study-head summary:hover, .study-menu[open] summary { color:var(--jade); border-color:currentColor; }
+    .study-head :focus-visible { outline:2px solid var(--jade); outline-offset:3px; }
+    .study-head button:focus:not(:focus-visible) { outline:none; }
+    .study-menu { position:relative; }
+    .study-options { position:absolute; right:0; top:calc(100% + 8px); display:grid; background:var(--surface); padding:6px;
+      width:min(234px,calc(100vw - 48px)); border:1px solid var(--border); border-radius:12px; box-shadow:0 12px 36px #001a2630; max-height:64dvh; overflow:auto; }
+    .study-options button { justify-content:flex-start; text-align:left; border-color:transparent; background:transparent; }
+    .study-options button:hover { background:var(--surface-2,var(--surface-alt)); }
+    .study-options .remove { color:var(--bad,#b04435); border-top:1px solid var(--border); border-radius:0 0 8px 8px; }
+    [data-theme=dark] .study-options .remove { color:#ffa894; }
+    .study-head #studioButton { border-color:transparent; color:var(--jade); background:transparent; }
+    #studioButton::before { content:""; width:16px; height:16px; background:
+      radial-gradient(circle at 4px 4px,currentColor 2.4px,transparent 2.8px),
+      radial-gradient(circle at 12px 12px,currentColor 2.4px,transparent 2.8px),
+      linear-gradient(currentColor,currentColor) 0 3px/100% 2px no-repeat,
+      linear-gradient(currentColor,currentColor) 0 11px/100% 2px no-repeat; }
+    #studioButton:hover { text-decoration:underline; text-underline-offset:4px; }
+    #studioClock:empty { display:none; }
+    .study-line { flex-wrap:wrap; border-top:1px solid var(--border); padding-top:14px; margin-top:16px; }
+    .study-line button, .study-line select { font-size:13px; min-height:34px; padding:7px 10px; }
+    .study-line select { flex:1; max-width:245px; min-width:130px; text-overflow:ellipsis; }
+    .study-head .study-line .push { margin-left:auto; }
+    .study-head #updateApp { margin-top:10px; }
+    .start-panel { padding:clamp(36px,7vw,82px) 16px; text-align:center; background:var(--surface); border:1px solid var(--border);
+      border-top:0; border-radius:0 0 18px 18px; margin:0; }
+    .start-panel h2 { font:650 clamp(21px,3vw,26px)/1.4 var(--ui-font); color:inherit; margin:0 0 8px; }
+    .start-panel p { font:400 15px/1.6 var(--ui-font); color:var(--muted-ui); margin:0 auto 24px; max-width:435px; }
+    .start-panel button { font-size:14px; padding:11px 16px; }
+    .start-panel .empty-actions { justify-content:center; }
+    .study-head .study-name h1, .start-panel, .study-options { font-kerning:normal; }
+    @media(max-width:885px) {
+      .study-bar { flex-wrap:wrap; }
+      .study-tools { flex-wrap:wrap; width:100%; }
+      .study-menu { margin-left:auto; }
+      .study-head :is(button,summary) { font-size:13px; }
+    }
+    @media(max-width:560px) {
+      main.container { padding:0 10px; margin-top:10px; }
+      .study-head { padding:14px 12px; }
+      .study-name h1 { font-size:18px; }
+      .study-name .seal { width:34px; height:34px; font-size:21px; }
+      .study-tools, .study-line { gap:6px; }
+      .study-head :is(button,summary,select) { padding:8px 9px; min-height:36px; }
+      .study-head #studioButton { padding-left:0; }
+      .study-line select { flex-basis:100%; max-width:100%; }
+      .study-head #studioButton::before { display:none; }
+      .start-panel .empty-actions { flex-direction:column; margin:auto; max-width:280px; }
+      .start-panel button { justify-content:center; }
+    }
+    .study-head .brand { flex:1; min-width:0; }
+    .study-head .badges { margin-top:10px; }
+    .study-head .badges:empty { display:none; }
+    .study-head .subtitle { font-size:14px; overflow-wrap:anywhere; }
+    .study-head .study-bar { align-items:flex-start; }
+    .study-head .study-name { align-items:flex-start; }
+    .study-head .study-tools { margin-top:2px; }
+    .study-head #btnGrade { margin-left:auto; }
+    .study-head #btnDrawer { border-color:transparent; color:var(--jade); }
+    .stats-bar { background:var(--surface); margin:0; border-radius:0; border-block:0; padding:0 22px 14px; gap:9px; box-shadow:none; }
+    .stat-group { gap:6px 20px; }
+    .stat-item { white-space:nowrap; }
+    .stat-item:last-child { margin-left:auto; }
+    .stats-bar .stat-group { flex:1 1 100%; }
+    .filters-row { padding:12px 18px; border:1px solid var(--border); background:var(--surface); border-radius:0 0 18px 18px; margin:0 0 14px; }
+    .filters-row .filters button:not(.active) { background:transparent; border-color:transparent; }
+    .filters-row .filters button:hover:not(:disabled) { border-color:var(--border); }
+    .filters-row .filters, .row-tools { gap:4px; }
+    .filters-row button.sm { padding:6px 9px; }
+    body.has-questions .study-head { border-bottom:0; padding-bottom:13px; }
+    body:not(.has-questions) :is(.stats-bar,.filters-row,.kind-filters,.nav-strip-wrap,.study-line,.subtitle,.badges,#btnReset) { display:none; }
+    body.no-lesson :is(#btnClearAll,#btnBackup,#btnDrawer) { display:none; }
+    .study-head .brand h1 { font-size:19px; }
+    @media(max-width:560px) {
+      .stats-bar, .filters-row { padding-inline:12px; }
+      .stat-group { gap:4px 12px; }
+      .study-head #btnGrade { margin-left:0; }
+      .filters-row .filters { flex-wrap:nowrap; overflow-x:auto; max-width:100%; padding-bottom:5px; }
+      .filters-row button { white-space:nowrap; }
+      .study-head .study-line #btnDrawer { padding-inline:0; }
+    }
   </style>
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="apple-touch-icon" href="./icons/180.png">
 </head>
 <body>
 
-<header class="topbar">
-  <div class="topbar-inner">
-    <div class="brand">
-      <h1 id="quizTitle">Trình Kiểm Tra Tiếng Trung v3.5</h1>
-      <div class="subtitle" id="quizSubtitle">Đang tải đề mẫu...</div>
-      <div class="badges" id="metaBadges"></div>
-    </div>
-    <div class="actions">
-      <button id="btnMode" class="active" title="Chuyển giữa Luyện tập và Thi thử">Chế độ: Luyện tập</button>
-      <button id="btnView" title="Chuyển giữa xem Từng câu và Danh sách">Xem: Từng câu</button>
-      <button id="btnTheme" class="with-icon" type="button" title="Chuyển giữa chế độ ban ngày và ban đêm" aria-pressed="false">Ban đêm</button>
-      <button id="btnDrawer">Từ vựng &amp; Ngữ pháp</button>
-      <button type="button" id="libraryButton" hidden>Kho đề</button>
-      <button type="button" id="studioButton" hidden>Không gian học tập</button>
-      <button type="button" id="installApp" hidden>Cài ứng dụng</button>
-      <button type="button" id="updateApp" hidden>Cập nhật ứng dụng</button>
-      <button id="btnImport" class="primary" title="Nạp đề hoặc khôi phục bản sao lưu">Nạp JSON</button>
-      <button id="btnBackup" type="button" title="Tải đề, bài làm và dấu trang">Sao lưu bài làm</button>
-      <button id="btnGrade">Nộp / Chấm bài</button>
-      <button id="btnReset" class="warning" title="Chỉ xóa bài làm và điểm số, vẫn giữ nguyên đề và dấu trang">Làm lại</button>
-      <button id="btnClearAll" class="danger" title="Xóa hoàn toàn đề hiện tại (câu hỏi, đoạn văn, từ vựng, ngữ pháp) và dữ liệu đã lưu">Xóa đề cũ / Tất cả</button>
-    </div>
-  </div>
-</header>
-
 <main class="container">
+  <header class="study-head">
+    <div class="study-bar">
+      <div class="study-name">
+        <span class="seal" lang="zh" aria-hidden="true">考</span>
+        <div class="brand">
+          <h1 id="quizTitle">Kiểm tra tiếng Trung</h1>
+          <div class="subtitle" id="quizSubtitle"></div>
+          <div class="badges" id="metaBadges"></div>
+        </div>
+      </div>
+      <div class="study-tools">
+        <button id="studioButton" hidden>Không gian học tập</button>
+        <button id="libraryButton" class="primary" hidden>Kho đề</button>
+        <details class="study-menu">
+          <summary>Thêm</summary>
+          <div class="study-options">
+            <button id="btnTheme" class="with-icon" aria-pressed="false">Ban đêm</button>
+            <button id="btnImport">Nạp JSON</button>
+            <button id="btnBackup">Sao lưu bài làm</button>
+            <button id="btnReset">Làm lại</button>
+            <button id="installApp" hidden>Cài ứng dụng</button>
+            <button id="btnClearAll" class="remove">Xóa đề và bài làm</button>
+          </div>
+        </details>
+      </div>
+    </div>
+    <button id="updateApp" hidden>Cập nhật ứng dụng</button>
+    <div class="study-line">
+      <button id="btnMode" title="Đổi chế độ luyện tập hoặc thi thử"></button>
+      <button id="btnView" title="Đổi cách xem câu hỏi"></button>
+      <button id="btnDrawer">Từ vựng &amp; ngữ pháp</button>
+      <button id="btnGrade" class="primary">Nộp bài</button>
+    </div>
+  </header>
   <div id="schemaWarning" class="warn-banner"></div>
 
   <section class="stats-bar">
@@ -1315,8 +1399,8 @@
 
 <script>
 const DEFAULT_DATA = {
-  title: "Đề Mẫu Đa Dạng v3.5 (Xáo Trộn, Ban Đêm, Focus Mode & Đủ 10 Dạng Bài)",
-  subtitle: "Từ vựng + Ngữ pháp + Đọc hiểu chuyên sâu • Tương thích @kiem-tra-html & @doc-hieu-html",
+  title: "Đề mẫu tiếng Trung",
+  subtitle: "10 dạng bài luyện từ vựng, ngữ pháp và đọc hiểu",
   meta: {
     schemaVersion: 2,
     scope: ["vocab", "grammar", "reading"],
@@ -2113,7 +2197,9 @@ function renderHeader() {
   const qsCount = (d.questions || []).length;
   const hasContent = hasDeckContent(d);
 
-  document.getElementById("quizTitle").textContent = d.title || "Trình Kiểm Tra Tiếng Trung";
+  document.body.classList.toggle("has-questions", qsCount > 0);
+  document.body.classList.toggle("no-lesson", !hasContent);
+  document.getElementById("quizTitle").textContent = hasContent && d.title ? d.title : "Kiểm tra tiếng Trung";
   document.getElementById("quizSubtitle").textContent = d.subtitle || "";
   const badges = document.getElementById("metaBadges");
   badges.innerHTML = "";
@@ -2149,11 +2235,11 @@ function renderHeader() {
   }
 
   const modeBtn = document.getElementById("btnMode");
-  modeBtn.textContent = state.mode === "practice" ? "Chế độ: Luyện tập" : "Chế độ: Thi thử";
+  modeBtn.textContent = state.mode === "practice" ? "Luyện tập" : "Thi thử";
   modeBtn.classList.toggle("active", state.mode === "practice");
 
   const viewBtn = document.getElementById("btnView");
-  viewBtn.textContent = state.viewMode === "focus" ? "Xem: Từng câu" : "Xem: Danh sách";
+  viewBtn.textContent = state.viewMode === "focus" ? "Từng câu" : "Danh sách";
   viewBtn.classList.toggle("active", state.viewMode === "focus");
 
   document.getElementById("btnGrade").disabled = qsCount === 0;
@@ -2654,12 +2740,12 @@ function renderQuiz() {
   if (!qs.length) {
     renderNavStrip(-1);
     container.innerHTML = `
-      <div class="q-card empty-state">
-        <div class="empty-title">Chưa có đề kiểm tra nào</div>
-        <div class="empty-desc">Đề cũ và toàn bộ dữ liệu bài làm đã được xóa sạch. Hãy nạp JSON đề mới hoặc khôi phục đề mẫu để tiếp tục.</div>
+      <div class="start-panel">
+        <h2>Bắt đầu làm bài</h2>
+        <p>Chọn đề trong kho, nạp tệp JSON hoặc thử đề mẫu.</p>
         <div class="empty-actions">
-          <button class="primary" onclick="openImportModal()">Nạp JSON mới</button>
-          <button onclick="restoreDefaultDeck()">Khôi phục đề mẫu</button>
+          <button class="primary" onclick="openImportModal()">Nạp JSON</button>
+          <button onclick="restoreDefaultDeck()">Mở đề mẫu</button>
         </div>
       </div>
     `;
@@ -3410,6 +3496,17 @@ if (window.matchMedia) {
 renderQuiz();
 </script>
 <script>
+const menu = document.querySelector(".study-menu");
+document.addEventListener("click", event => {
+  if (!menu.contains(event.target) || event.target.closest("button")) menu.open = false;
+});
+menu.addEventListener("keydown", event => {
+  event.stopPropagation();
+  if (event.key === "Escape") {
+    menu.open = false;
+    menu.querySelector("summary").focus();
+  }
+});
 window.studyApp = "quiz";
 if (location.protocol !== "file:") document.getElementById("libraryButton").hidden = false;
 </script>

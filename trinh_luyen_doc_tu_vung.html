@@ -47,48 +47,10 @@
     }
 
     /* Header & Sticky Control Bar */
-    header {
-      background: var(--surface);
-      border-bottom: 1px solid var(--border);
-      padding: 15px 16px 13px;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      box-shadow: 0 2px 12px rgba(0,0,0,0.04);
-    }
-
     .container {
       max-width: 1040px;
       margin: 0 auto;
       padding: 0 16px;
-    }
-
-    .header-top {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 12px;
-    }
-
-    .title-group h1 {
-      font-size: 1.26rem;
-      font-weight: 700;
-      color: var(--accent);
-      letter-spacing: -0.01em;
-    }
-
-    .title-group p {
-      font-size: 0.81rem;
-      color: var(--ink-muted);
-    }
-
-    .controls {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
-      align-items: center;
     }
 
     button, select {
@@ -145,16 +107,6 @@
       font-weight: 600;
     }
 
-    .toolbar-secondary {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      padding-top: 8px;
-      border-top: 1px dashed var(--border);
-    }
-
     .cluster-tabs {
       display: flex;
       gap: 6px;
@@ -169,13 +121,6 @@
       border-radius: 20px;
       padding: 4px 12px;
       font-size: 0.8rem;
-    }
-
-    .deck-bar {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      flex-wrap: wrap;
     }
 
     /* Paste / Import Drawer */
@@ -295,28 +240,6 @@
     }
 
     /* Empty State */
-    .empty-state {
-      background: var(--surface);
-      border: 2px dashed var(--border);
-      border-radius: 16px;
-      padding: 46px 24px;
-      text-align: center;
-      margin: 28px 0;
-    }
-
-    .empty-state h2 {
-      font-size: 1.22rem;
-      color: var(--ink);
-      margin-bottom: 8px;
-    }
-
-    .empty-state p {
-      font-size: 0.9rem;
-      color: var(--ink-muted);
-      max-width: 540px;
-      margin: 0 auto 20px;
-    }
-
     .empty-actions {
       display: flex;
       justify-content: center;
@@ -737,51 +660,140 @@
       .char-btn { font-size: 1.95rem; }
       .chunk-pill { font-size: 1.15rem; }
     }
+    /* One page width for the title, controls and lesson. */
+    :root { --page-width: 1080px; --ui-font: "Segoe UI", system-ui, Arial, sans-serif; }
+    body, button, select, input { font-family: var(--ui-font); letter-spacing: normal; word-spacing: normal; }
+    body { --jade: var(--primary,var(--accent)); --muted-ui:var(--muted,var(--ink-muted)); }
+    main.container { max-width:var(--page-width); margin:24px auto 70px; padding:0 20px; }
+    .study-head { position:relative; z-index:40; background:var(--surface); border:1px solid var(--border);
+      border-radius:18px 18px 0 0; padding:18px 22px; }
+    .study-bar, .study-tools, .study-line, .study-name { display:flex; align-items:center; gap:8px; }
+    .study-bar { justify-content:space-between; gap:14px; }
+    .study-name { gap:12px; min-width:0; }
+    .study-name h1 { color:inherit; font:650 20px/1.35 var(--ui-font); margin:0; letter-spacing:normal; overflow-wrap:anywhere; }
+    .study-name .seal { flex:none; display:grid; place-items:center; height:42px; width:42px; border-radius:10px;
+      color:#fff8e8; font:26px/1 "KaiTi","DFKai-SB",serif; background:#934234; }
+    .study-tools { flex:none; }
+    .study-head :is(button,summary,select) { cursor:pointer; font:600 14px/1.35 var(--ui-font); letter-spacing:normal;
+      border-radius:9px; padding:9px 12px; min-height:38px; display:inline-flex; align-items:center; justify-content:center; gap:6px; white-space:nowrap; }
+    .study-head summary { list-style:none; background:transparent; border:1px solid var(--border); }
+    .study-head summary::-webkit-details-marker { display:none; }
+    .study-head summary::after { content:""; width:6px; height:6px; border:solid currentColor; border-width:0 1.5px 1.5px 0; transform:translateY(-2px) rotate(45deg); margin-left:4px; }
+    .study-head summary:hover, .study-menu[open] summary { color:var(--jade); border-color:currentColor; }
+    .study-head :focus-visible { outline:2px solid var(--jade); outline-offset:3px; }
+    .study-head button:focus:not(:focus-visible) { outline:none; }
+    .study-menu { position:relative; }
+    .study-options { position:absolute; right:0; top:calc(100% + 8px); display:grid; background:var(--surface); padding:6px;
+      width:min(234px,calc(100vw - 48px)); border:1px solid var(--border); border-radius:12px; box-shadow:0 12px 36px #001a2630; max-height:64dvh; overflow:auto; }
+    .study-options button { justify-content:flex-start; text-align:left; border-color:transparent; background:transparent; }
+    .study-options button:hover { background:var(--surface-2,var(--surface-alt)); }
+    .study-options .remove { color:var(--bad,#b04435); border-top:1px solid var(--border); border-radius:0 0 8px 8px; }
+    [data-theme=dark] .study-options .remove { color:#ffa894; }
+    .study-head #studioButton { border-color:transparent; color:var(--jade); background:transparent; }
+    #studioButton::before { content:""; width:16px; height:16px; background:
+      radial-gradient(circle at 4px 4px,currentColor 2.4px,transparent 2.8px),
+      radial-gradient(circle at 12px 12px,currentColor 2.4px,transparent 2.8px),
+      linear-gradient(currentColor,currentColor) 0 3px/100% 2px no-repeat,
+      linear-gradient(currentColor,currentColor) 0 11px/100% 2px no-repeat; }
+    #studioButton:hover { text-decoration:underline; text-underline-offset:4px; }
+    #studioClock:empty { display:none; }
+    .study-line { flex-wrap:wrap; border-top:1px solid var(--border); padding-top:14px; margin-top:16px; }
+    .study-line button, .study-line select { font-size:13px; min-height:34px; padding:7px 10px; }
+    .study-line select { flex:1; max-width:245px; min-width:130px; text-overflow:ellipsis; }
+    .study-head .study-line .push { margin-left:auto; }
+    .study-head #updateApp { margin-top:10px; }
+    .start-panel { padding:clamp(36px,7vw,82px) 16px; text-align:center; background:var(--surface); border:1px solid var(--border);
+      border-top:0; border-radius:0 0 18px 18px; margin:0; }
+    .start-panel h2 { font:650 clamp(21px,3vw,26px)/1.4 var(--ui-font); color:inherit; margin:0 0 8px; }
+    .start-panel p { font:400 15px/1.6 var(--ui-font); color:var(--muted-ui); margin:0 auto 24px; max-width:435px; }
+    .start-panel button { font-size:14px; padding:11px 16px; }
+    .start-panel .empty-actions { justify-content:center; }
+    .study-head .study-name h1, .start-panel, .study-options { font-kerning:normal; }
+    @media(max-width:885px) {
+      .study-bar { flex-wrap:wrap; }
+      .study-tools { flex-wrap:wrap; width:100%; }
+      .study-menu { margin-left:auto; }
+      .study-head :is(button,summary) { font-size:13px; }
+    }
+    @media(max-width:560px) {
+      main.container { padding:0 10px; margin-top:10px; }
+      .study-head { padding:14px 12px; }
+      .study-name h1 { font-size:18px; }
+      .study-name .seal { width:34px; height:34px; font-size:21px; }
+      .study-tools, .study-line { gap:6px; }
+      .study-head :is(button,summary,select) { padding:8px 9px; min-height:36px; }
+      .study-head #studioButton { padding-left:0; }
+      .study-line select { flex-basis:100%; max-width:100%; }
+      .study-head #studioButton::before { display:none; }
+      .start-panel .empty-actions { flex-direction:column; margin:auto; max-width:280px; }
+      .start-panel button { justify-content:center; }
+    }
+    .study-name .seal { background:#245e4d; }
+    .study-head .study-tools .primary { font-size:14px; }
+    .study-head .study-line select { min-width:0; }
+    .study-line #savedDecksSelect { flex:2 1 140px; }
+    .study-line #voiceSelect { flex:1 1 120px; }
+    .study-head .cluster-tabs { margin-top:12px; }
+    .study-head .cluster-tabs button { font-weight:500; padding:5px 12px; min-height:32px; border-radius:20px; }
+    body.has-deck .study-head { border-radius:18px; }
+    body:not(.has-deck) :is(.study-line,.cluster-tabs,.needs-deck) { display:none; }
+    .study-head .study-options #readerThemeButton { font-weight:600; }
+    #toast { max-width:min(430px,90vw); pointer-events:none; overflow-wrap:anywhere; }
+    #toast:empty, .paste-drawer.open ~ .start-panel { display:none !important; }
+    main:has(.paste-drawer.open) .study-head { border-radius:18px; }
+    .paste-drawer { margin-top:14px; scroll-margin-top:16px; }
+    .section-header { margin-top:20px; }
+    .section-header, .title-group, .meaning, .hanviet, .lyric-vi, .ex-vi, .chunk-panel .desc, .card .meta-row { letter-spacing:normal; word-spacing:normal; }
+    .card :is(.meaning,.ex-vi,.hanviet), .lyric-vi { font-family:var(--ui-font); }
+    .card .char-btn { padding-inline:1px; }
+    @media(max-width:560px) {
+      .study-line #savedDecksSelect, .study-line #voiceSelect { flex:1 1 100%; }
+      .study-line #btnAutoPlay { flex:1; }
+      .study-line :is(#btnHidePy,#btnHideVi) { flex:1; }
+    }
   </style>
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="apple-touch-icon" href="./icons/180.png">
 </head>
 <body>
 
-<header>
-  <div class="container">
-    <div class="header-top">
-      <div class="title-group">
-        <h1 id="deckTitleDisplay">🔊 Trình Luyện Đọc Từ Vựng Tiếng Trung</h1>
-        <p>Bấm thẳng vào <strong>từng chữ Hán</strong> để nghe âm đơn, hoặc bấm <strong>➕ Nạp từ mới</strong> (dán văn bản hoặc JSON).</p>
-      </div>
-      <div class="controls">
-      <button type="button" id="libraryButton" hidden>Kho từ vựng</button>
-      <button type="button" id="studioButton" hidden>Không gian học tập</button>
-      <button type="button" id="installApp" hidden>Cài ứng dụng</button>
-      <button type="button" id="updateApp" hidden>Cập nhật ứng dụng</button>
-        <button class="warm-btn" onclick="openImportDrawer('json')">➕ Nạp từ mới</button>
-        <button id="btnAutoPlay" class="primary" onclick="toggleAutoPlay()">▶ Đọc nối tiếp</button>
-        <button id="btnRepeat" onclick="cycleRepeat()" title="Chuyển chế độ lặp: 1 lần -> 2 lần -> 3 lần">🔁 Lặp: 1x</button>
-        <button id="btnSpeed" onclick="toggleGlobalSpeed()">⚡ 1.0x</button>
-        <button id="btnHidePy" onclick="toggleHide('hide-pinyin', this)">👁️ Ẩn Pinyin</button>
-        <button id="btnHideVi" onclick="toggleHide('hide-meaning', this)">🙈 Ẩn Nghĩa</button>
-        <select id="voiceSelect" title="Chọn giọng đọc tiếng Trung"></select>
-        <button id="readerThemeButton" type="button" onclick="toggleReaderTheme()"></button>
-      </div>
-    </div>
-
-    <div class="toolbar-secondary">
-      <div class="cluster-tabs" id="clusterTabs"></div>
-
-      <div class="deck-bar">
-        <select id="savedDecksSelect" title="Chuyển đổi giữa các bộ từ đã lưu" onchange="loadSavedDeck(this.value)"></select>
-        <button onclick="deleteCurrentDeck()" title="Xóa bộ từ đang chọn">🗑️ Xóa bộ</button>
-        <button onclick="exportDeckJSON()" title="Xuất bộ từ đang chọn">Xuất JSON</button>
-        <button onclick="backupDecks()">💾 Sao lưu tất cả</button>
-        <button onclick="document.getElementById('importFileInput').click()" title="Mở bộ từ hoặc khôi phục bản sao lưu">📂 Mở file JSON</button>
-        <input type="file" id="importFileInput" accept=".json" style="display:none" onchange="importDeckJSON(event)" />
-      </div>
-    </div>
-  </div>
-</header>
-
 <main class="container">
+  <header class="study-head">
+    <div class="study-bar">
+      <div class="study-name">
+        <span class="seal" lang="zh" aria-hidden="true">读</span>
+        <h1 id="deckTitleDisplay">Luyện đọc từ vựng</h1>
+      </div>
+      <div class="study-tools">
+        <button id="studioButton" hidden>Không gian học tập</button>
+        <button id="libraryButton" class="primary" hidden>Kho từ vựng</button>
+        <details class="study-menu">
+          <summary>Thêm</summary>
+          <div class="study-options">
+            <button id="readerThemeButton" onclick="toggleReaderTheme()"></button>
+            <button onclick="openImportDrawer('json')">Nạp từ mới</button>
+            <button onclick="document.getElementById('importFileInput').click()">Mở file JSON</button>
+            <button class="needs-deck" onclick="exportDeckJSON()">Xuất JSON</button>
+            <button class="needs-deck" onclick="backupDecks()">Sao lưu tất cả</button>
+            <button id="installApp" hidden>Cài ứng dụng</button>
+            <button class="needs-deck remove" onclick="deleteCurrentDeck()">Xóa bộ từ</button>
+          </div>
+        </details>
+      </div>
+    </div>
+    <button id="updateApp" hidden>Cập nhật ứng dụng</button>
+    <input type="file" id="importFileInput" accept=".json,application/json" hidden onchange="importDeckJSON(event)">
+    <div class="study-line">
+      <select id="savedDecksSelect" aria-label="Bộ từ đã lưu" onchange="loadSavedDeck(this.value)"></select>
+      <button id="btnAutoPlay" class="primary" onclick="toggleAutoPlay()">Đọc nối tiếp</button>
+      <button id="btnRepeat" onclick="cycleRepeat()" title="Đổi số lần lặp">Lặp 1×</button>
+      <button id="btnSpeed" onclick="toggleGlobalSpeed()" title="Tốc độ đọc">1×</button>
+      <button id="btnHidePy" onclick="toggleHide('hide-pinyin', this)">Ẩn Pinyin</button>
+      <button id="btnHideVi" onclick="toggleHide('hide-meaning', this)">Ẩn nghĩa</button>
+      <select id="voiceSelect" aria-label="Giọng đọc tiếng Trung"></select>
+    </div>
+    <div class="cluster-tabs" id="clusterTabs"></div>
+  </header>
   <!-- Drawer Nạp Từ Mới (Hỗ trợ cả Text thô & JSON trực tiếp) -->
   <section class="paste-drawer" id="pasteDrawer">
     <div class="drawer-header">
@@ -791,7 +803,7 @@
 
     <div class="mode-switcher">
       <button id="tabModeJson" class="mode-tab active" onclick="switchImportMode('json')">🧩 Dán mã JSON (Từ AI / Sao lưu)</button>
-      <button id="tabModeText" class="mode-tab" onclick="switchImportMode('text')">📋 Dán danh sách từ thô / Excel</button>
+      <button id="tabModeText" class="mode-tab" onclick="switchImportMode('text')">Dán danh sách từ / Excel</button>
     </div>
 
     <!-- Chế độ 1: Dán trực tiếp văn bản JSON -->
@@ -867,13 +879,13 @@ Ví dụ:
   </section>
 
   <!-- Trạng thái trống khi chưa có bộ từ nào -->
-  <section class="empty-state" id="emptyState">
-    <h2>📭 Chưa có bộ từ vựng nào được nạp</h2>
-    <p>File này là khung luyện đọc sạch (không chứa dữ liệu mẫu). Hãy dán mã <strong>JSON</strong> từ Gemini, dán danh sách từ thô hoặc mở file <code>.json</code> có sẵn để bắt đầu luyện đọc.</p>
+  <section class="start-panel" id="emptyState">
+    <h2>Chọn bộ từ để luyện đọc</h2>
+    <p>Mở kho từ vựng, dán danh sách hoặc chọn tệp JSON trên thiết bị.</p>
     <div class="empty-actions">
-      <button class="primary" onclick="openImportDrawer('json')">🧩 Dán mã JSON ngay</button>
-      <button class="warm-btn" onclick="openImportDrawer('text')">📋 Dán danh sách từ thô</button>
-      <button onclick="document.getElementById('importFileInput').click()">📂 Mở file .JSON</button>
+      <button class="primary" onclick="openImportDrawer('json')">Dán JSON</button>
+      <button class="warm-btn" onclick="openImportDrawer('text')">Dán danh sách từ</button>
+      <button onclick="document.getElementById('importFileInput').click()">Mở file JSON</button>
     </div>
   </section>
 
@@ -893,7 +905,7 @@ Ví dụ:
   </section>
 </main>
 
-<div class="status-toast" id="toast">Sẵn sàng — Bấm "➕ Nạp từ mới" để dán JSON hoặc từ vựng!</div>
+<div class="status-toast" id="toast" role="status"></div>
 
 <script>
 const STORAGE_KEY = "zh_vocab_reader_master_v2";
@@ -913,7 +925,7 @@ let singlePlayToken = 0;
 function renderReaderTheme() {
   const dark = document.documentElement.dataset.theme === "dark";
   const button = document.getElementById("readerThemeButton");
-  button.textContent = dark ? "☀️ Ban ngày" : "🌙 Ban đêm";
+  button.textContent = dark ? "Ban ngày" : "Ban đêm";
   button.setAttribute("aria-pressed", String(dark));
 }
 
@@ -957,9 +969,10 @@ function saveStorage() {
 }
 
 function renderEmptyState() {
+  document.body.classList.remove("has-deck");
   currentVocab = [];
   currentChunks = [];
-  document.getElementById("deckTitleDisplay").textContent = "🔊 Trình Luyện Đọc Từ Vựng Tiếng Trung";
+  document.getElementById("deckTitleDisplay").textContent = "Luyện đọc từ vựng";
   document.getElementById("emptyState").style.display = "block";
   document.getElementById("vocabContainer").innerHTML = "";
   document.getElementById("chunkSection").style.display = "none";
@@ -973,13 +986,15 @@ function loadDeckIntoState(key) {
     renderEmptyState();
     return;
   }
+  document.body.classList.add("has-deck");
+  document.getElementById("vocabContainer").style.display = "block";
   currentDeckKey = key;
   const deck = allDecks[key];
   currentVocab = deck.vocab || [];
   currentChunks = deck.chunks || [];
 
   document.getElementById("emptyState").style.display = currentVocab.length === 0 && currentChunks.length === 0 ? "block" : "none";
-  document.getElementById("deckTitleDisplay").textContent = `🔊 ${deck.title}`;
+  document.getElementById("deckTitleDisplay").textContent = deck.title;
   activeFilter = "all";
 
   renderDeckSelector();
@@ -999,7 +1014,7 @@ function renderDeckSelector() {
   keys.forEach(key => {
     const opt = document.createElement("option");
     opt.value = key;
-    opt.textContent = `📚 ${allDecks[key].title} (${(allDecks[key].vocab || []).length} từ)`;
+    opt.textContent = `${allDecks[key].title} (${(allDecks[key].vocab || []).length} từ)`;
     if (key === currentDeckKey) opt.selected = true;
     sel.appendChild(opt);
   });
@@ -1500,7 +1515,10 @@ function importDeckJSON(event) {
 }
 
 function showToast(msg) {
-  document.getElementById("toast").textContent = msg;
+  const toast = document.getElementById("toast");
+  toast.textContent = msg;
+  clearTimeout(showToast.timer);
+  showToast.timer = setTimeout(() => { toast.textContent = ""; }, 3500);
 }
 
 function populateVoices() {
@@ -1595,7 +1613,7 @@ function stopAllPlayback() {
   singlePlayToken++;
   endReading();
   const btn = document.getElementById("btnAutoPlay");
-  btn.textContent = "▶ Đọc nối tiếp";
+  btn.textContent = "Đọc nối tiếp";
   btn.classList.remove("playing");
   highlightCard(null);
 }
@@ -1633,7 +1651,7 @@ function toggleGlobalSpeed() {
   if (globalRate === 1.0) globalRate = 0.7;
   else if (globalRate === 0.7) globalRate = 0.5;
   else globalRate = 1.0;
-  document.getElementById("btnSpeed").textContent = `⚡ ${globalRate}x`;
+  document.getElementById("btnSpeed").textContent = `${globalRate}×`;
   showToast(`Đã chỉnh tốc độ đọc thành ${globalRate}x`);
 }
 
@@ -1643,14 +1661,15 @@ function cycleRepeat() {
   else repeatCount = 1;
 
   const btn = document.getElementById("btnRepeat");
-  btn.textContent = `🔁 Lặp: ${repeatCount}x`;
+  btn.textContent = `Lặp ${repeatCount}×`;
   btn.classList.toggle("active-toggle", repeatCount > 1);
   showToast(`Đã bật chế độ đọc lặp ${repeatCount} lần cho mỗi từ!`);
 }
 
 function toggleHide(cls, btn) {
   document.body.classList.toggle(cls);
-  btn.classList.toggle("active-toggle");
+  const hidden = btn.classList.toggle("active-toggle");
+  btn.textContent = (hidden ? "Hiện " : "Ẩn ") + (cls === "hide-pinyin" ? "Pinyin" : "nghĩa");
 }
 
 function toggleAutoPlay() {
@@ -1672,7 +1691,7 @@ function toggleAutoPlay() {
   isAutoPlaying = true;
   autoPlayIndex = 0;
   const btn = document.getElementById("btnAutoPlay");
-  btn.textContent = "⏹ Dừng đọc";
+  btn.textContent = "Dừng đọc";
   btn.classList.add("playing");
   runAutoPlayStep(1);
 }
@@ -1740,7 +1759,7 @@ function renderClusterTabs() {
 
   const chunkBtn = document.createElement("button");
   chunkBtn.className = "tab-btn";
-  chunkBtn.textContent = `✂️ Luyện đọc Chunking (${currentChunks.length})`;
+  chunkBtn.textContent = `Đọc theo cụm (${currentChunks.length})`;
   chunkBtn.onclick = () => filterCluster("chunk", chunkBtn);
   tabsEl.appendChild(chunkBtn);
 }
@@ -1938,6 +1957,17 @@ document.addEventListener("visibilitychange", () => {
 initStorage();
 </script>
 <script>
+const menu = document.querySelector(".study-menu");
+document.addEventListener("click", event => {
+  if (!menu.contains(event.target) || event.target.closest("button")) menu.open = false;
+});
+menu.addEventListener("keydown", event => {
+  event.stopPropagation();
+  if (event.key === "Escape") {
+    menu.open = false;
+    menu.querySelector("summary").focus();
+  }
+});
 window.studyApp = "reader";
 if (location.protocol !== "file:") document.getElementById("libraryButton").hidden = false;
 </script>

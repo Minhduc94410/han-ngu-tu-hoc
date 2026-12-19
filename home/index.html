@@ -38,7 +38,7 @@
     header, nav, blockquote { width: min(88%, 1120px); margin-inline: auto }
     header, h1, button, .cta, .mark { display: flex; align-items: center }
     header { justify-content: space-between; padding-block: 22px; border-bottom: 1px solid var(--line) }
-    h1 { margin: 0; gap: 13px; font: bold clamp(26px, 3vw, 34px)/1 Georgia, serif; letter-spacing: -.04em }
+    h1 { margin: 0; gap: 13px; font: bold clamp(26px, 3vw, 34px)/1 "Segoe UI", system-ui, sans-serif; letter-spacing: normal }
     .seal {
       display: inline-block;
       writing-mode: vertical-rl;
@@ -91,7 +91,7 @@
       letter-spacing: .07em;
       text-shadow: 0 0 20px var(--paper);
     }
-    .translation { margin: 15px 0 0; font: italic clamp(18px, 1.55vw, 23px)/1.52 Georgia, serif }
+    .translation { margin: 15px 0 0; font: 400 clamp(18px, 1.55vw, 23px)/1.52 "Segoe UI", system-ui, sans-serif }
     nav {
       margin-top: -54px;
       display: grid;
@@ -99,7 +99,7 @@
       gap: 22px;
       padding-bottom: 40px;
     }
-    a {
+    nav a {
       --accent: #174c3c;
       --art: url("assets/3.webp");
       position: relative;
@@ -114,7 +114,7 @@
       box-shadow: 0 14px 30px #1c261312;
     }
     a + a { --accent: #893528; --art: url("assets/4.webp") }
-    a::before {
+    nav a::before {
       content: "";
       position: absolute;
       inset: 0;
@@ -123,14 +123,14 @@
       pointer-events: none;
       opacity: .57;
     }
-    a > * { position: relative }
+    nav a > * { position: relative }
     a:focus-visible, button:focus-visible { outline: 3px solid var(--ink); outline-offset: 5px }
     .mark { gap: 18px; font: 17px/1 var(--brush); letter-spacing: .13em; color: #fae5bc }
     .mark b { color: #fffdf5; font: 56px/.95 var(--brush); letter-spacing: 0 }
-    h2 { margin: 20px 0 6px; font: 600 clamp(24px, 2.35vw, 32px)/1.25 Georgia, serif; letter-spacing: -.03em }
+    h2 { margin: 20px 0 6px; font: 600 clamp(24px, 2.35vw, 32px)/1.25 "Segoe UI", system-ui, sans-serif; letter-spacing: normal }
     a p { flex: 1; font-size: 16px; line-height: 1.6; margin: 0; max-width: 32ch }
     .cta { margin-top: 23px; padding-top: 15px; border-top: 1px solid #fff4da59; justify-content: space-between; font-weight: 600 }
-    .cta::after { content: "→"; font: 26px/1 Georgia, serif }
+    .cta::after { content: "→"; font: 26px/1 "Segoe UI", system-ui, sans-serif }
     @media (prefers-reduced-motion: no-preference) {
       a, .cta::after { transition: transform .2s }
       a:hover { transform: translateY(-4px) }
@@ -158,11 +158,22 @@
       h2 { font-size: clamp(20px, 6vw, 24px); }
       .cta { margin-top: 15px; padding-top: 12px }
     }
+    header .publish { margin-left:auto; margin-right:14px; padding:9px 14px; color:inherit; font-size:15px; font-weight:600; border:1px solid var(--line); border-radius:20px; text-decoration:none }
+    header .publish:hover { border-color:currentColor }
+    h1,h2,.translation,a p,.cta { word-spacing:normal; letter-spacing:normal; font-kerning:normal; text-align:left }
+    @media(max-width:450px) {
+      header { width:94% }
+      header .publish { padding:8px 10px; margin-right:8px; font-size:13px }
+      h1 { font-size:21px; gap:8px }
+      header button { height:36px; width:36px }
+      .seal { font-size:17px }
+    }
   </style>
 </head>
 <body>
   <header>
     <h1><span class="seal" lang="zh">汉语</span>Học Trung</h1>
+    <a class="publish" href="dang-json.html">Đăng JSON</a>
     <button type="button" aria-label="Chế độ tối"><span aria-hidden="true"></span></button>
   </header>
   <main>

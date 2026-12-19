@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
+  <title>Đăng JSON · Học Trung</title>
+  <style>
+    * { box-sizing:border-box }
+    :root { color-scheme:light; --paper:#f7f3e8; --surface:#fffef9; --text:#183830; --sub:#526860; --line:#c9d3ca; --jade:#185643; --on:#fff }
+    :root[data-theme=dark] { color-scheme:dark; --paper:#101e23; --surface:#17292f; --text:#ecf5ed; --sub:#b1c9c2; --line:#405857; --jade:#85e1c0; --on:#10342c }
+    body { margin:0; color:var(--text); background:var(--paper); font:16px/1.5 "Segoe UI",system-ui,sans-serif }
+    main { width:min(92%,640px); margin:clamp(18px,5vh,56px) auto }
+    a { color:var(--jade); font-weight:600; text-underline-offset:3px }
+    main>a { text-decoration:none }
+    form { margin-top:20px; padding:clamp(18px,4vw,32px); background:var(--surface); border:1px solid var(--line); border-radius:20px; box-shadow:0 12px 35px #13261d09 }
+    h1 { font-size:26px; margin:0 0 5px }
+    p,small { margin:0; color:var(--sub); font-size:14px }
+    fieldset { margin:0; padding:0; border:0; min-width:0 }
+    label { display:block; font-weight:600; margin:16px 0 5px }
+    button,input,select { width:100%; color:inherit; background:var(--surface); border:1px solid var(--line); font:inherit; border-radius:10px; padding:10px 12px }
+    input::file-selector-button { color:var(--jade); background:transparent; border:none; font:inherit; font-weight:600; cursor:pointer; margin-right:10px }
+    button { cursor:pointer; font-weight:600; background:var(--jade); color:var(--on); border:0; padding:13px; margin-top:20px }
+    button:disabled { opacity:.65; cursor:wait }
+    .pair { display:grid; grid-template-columns:1fr 1fr; gap:12px }
+    .pair>div { min-width:0 }
+    #preview,#status { overflow-wrap:anywhere; margin-top:10px; white-space:pre-line }
+    #status:empty { margin:0 }
+    #status { font-size:15px; font-weight:600 }
+    [data-error=true] { color:#ba4236 }
+    [data-theme=dark] [data-error=true] { color:#ffac92 }
+    #result { display:flex; gap:18px; flex-wrap:wrap }
+    #result a { margin-top:10px }
+    @media(max-width:540px) { .pair { grid-template-columns:1fr; gap:0 } }
+  </style>
+  <script type="module" src="./publish.mjs"></script>
+</head>
+<body>
+<main>
+  <a href="./">← Học Trung</a>
+  <form autocomplete="off">
+    <h1>Đăng tài liệu JSON</h1>
+    <p>Tệp sẽ được công khai trong kho GitHub <strong>han-ngu-tu-hoc</strong>. Vercel tự cập nhật ứng dụng sau khi đăng.</p>
+    <fieldset>
+      <div class="pair">
+        <div><label for="root">Kho học liệu</label>
+          <select id="root">
+            <option value="json_dekiemtra">Đề kiểm tra</option>
+            <option value="json_tuvung">Từ vựng</option>
+          </select>
+        </div>
+        <div><label for="folder">Thư mục</label><select id="folder"><option value="">Thư mục gốc</option></select></div>
+      </div>
+      <label for="sub">Thư mục con mới <small>(tùy chọn)</small></label>
+      <input id="sub" placeholder="Ví dụ HSK 3/Bài 01" spellcheck="false">
+      <label for="file">Chọn tệp JSON</label>
+      <input id="file" type="file" accept=".json,application/json" required>
+      <p id="preview" role="status"></p>
+      <label for="token">Token GitHub</label>
+      <input type="password" id="token" autocomplete="off" required spellcheck="false" placeholder="Dán token cho lần đăng này">
+      <small><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Tạo token</a> cho repo này với quyền Contents → Read and write. Token chỉ gửi đến GitHub.</small>
+      <button type="submit">Đăng lên GitHub và triển khai</button>
+    </fieldset>
+    <div id="status" role="status" aria-live="polite"></div>
+    <div id="result"></div>
+  </form>
+</main>
+</body>
+</html>

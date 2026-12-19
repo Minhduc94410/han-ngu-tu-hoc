@@ -11,6 +11,12 @@ Chọn **Luyện đọc** để nghe từng chữ, từng từ hoặc luyện ng
 <a id="dang"></a>
 ## Đăng học liệu lên GitHub
 
+**[Đăng JSON từ trang chủ](https://hoctrung.vercel.app/dang-json.html)**
+
+Chọn kho và thư mục, chọn tệp JSON rồi nhập token GitHub có quyền **Contents → Read and write** cho repo `han-ngu-tu-hoc`. Ô thư mục con cho phép tạo đường dẫn như `HSK 3/Bài 01`. Bấm **Đăng lên GitHub và triển khai**. Nếu tên tệp đã có, ứng dụng sẽ hỏi trước khi ghi đè. Xem trạng thái Vercel qua liên kết commit. Khi hoàn tất, mở ứng dụng tương ứng và cập nhật kho.
+
+**Đăng trực tiếp trên GitHub**
+
 1. Đăng nhập GitHub bằng tài khoản có quyền ghi. Mở [json_dekiemtra](https://github.com/Minhduc94410/han-ngu-tu-hoc/tree/main/json_dekiemtra) để đăng đề hoặc [json_tuvung](https://github.com/Minhduc94410/han-ngu-tu-hoc/tree/main/json_tuvung) để đăng bộ từ.
 2. Chọn **Add file → Upload files**, kéo tệp `.json` vào trang rồi chọn **Commit changes** trên nhánh `main`. Mỗi tệp chứa một tài liệu. Nội dung đã đẩy lên kho công khai sẽ hiển thị cho mọi người.
 3. Để tạo thư mục mới, chọn **Add file → Create new file**, nhập cả đường dẫn như `HSK3/Ngữ pháp/Bài 01.json`, dán nội dung từ một ví dụ bên dưới rồi commit. Dấu `/` phân chia các cấp thư mục.

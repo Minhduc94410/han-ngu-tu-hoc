@@ -30,7 +30,7 @@
     body.studyPaper .card.is-speaking { background:var(--warm-light); }
     body.studyQuiet :is(.subtitle,.badges,.title-group p,.kbd-tip) { display:none }
     body.studyQuiet header { position:static }
-    body.studyQuiet header button:not(#studioButton,#btnAutoPlay,#btnGrade,#btnImport,#libraryButton,#btnDrawer), body.studyQuiet .deck-bar { display:none }
+    body.studyQuiet .study-line button:not(#btnAutoPlay,#btnGrade,#btnDrawer), body.studyQuiet #voiceSelect { display:none }
     body.studyQuiet .cluster-tabs button { display:inline-flex !important; }
     #studioDialog {
       width:min(450px,100vw); height:100dvh; max-height:100dvh; max-width:100vw;
@@ -196,7 +196,7 @@
     if (py !== defaults.py) text.push('body :is(.pinyin,.sentence-py,.py,.q-pinyin) {font-size:' + py + 'px !important}');
     if (vi !== defaults.vi) text.push('body :is(.meaning,.lyric-vi,.ex-vi,.feedback-box,.vi-prompt,.q-sub,.hint-box) {font-size:' + vi + 'px !important}');
     if (spacing !== defaults.spacing) text.push('main :is(.q-prompt,.passage-text,.meaning,.pinyin,.sentence-zh,.feedback-box,.opt-btn,.char-btn) {line-height:' + spacing + ' !important}');
-    if (width !== defaults.width) text.push('body main.container {max-width:' + width + 'px}');
+    text.push('body main.container {max-width:' + width + 'px}');
     typography.textContent = ':root {--paperBase:' + (paper === 9 ? '#f1f4f2' : '#f6f2e8') + '} [data-theme=dark] body {--paperBase:#0b1720} ' + text.join('\n');
     sliders.forEach((input,i) => {
       input.value = settings[input.dataset.range];

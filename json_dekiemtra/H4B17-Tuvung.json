@@ -1,0 +1,1384 @@
+{
+  "format": "kiem-tra-v1",
+  "state": {
+    "data": {
+      "title": "Kiểm Tra Toàn Diện 16 Từ Vựng Cuối Năm & Sinh Hoạt (30 Câu)",
+      "subtitle": "Bao phủ 16 từ cốt lõi, từ mở rộng, collocation & bẫy đồng nghĩa | 30 câu (không có bài tập dịch) | Độ khó: Dễ – Trung bình | Tự do tối ưu ghi nhớ",
+      "meta": {
+        "schemaVersion": 2,
+        "scope": [
+          "vocab",
+          "grammar",
+          "reading"
+        ],
+        "difficulty": "trung-binh",
+        "difficultyLabel": "Dễ – Trung bình",
+        "hsk3": false,
+        "hskLevel": null,
+        "designGoal": "Kiểm tra toàn diện 16 từ cốt lõi, 14 họ từ mở rộng, collocation/thành ngữ, bẫy đồng nghĩa & lặp chéo dạng bài (không gồm bài tập dịch)"
+      },
+      "vocab": [
+        {
+          "word": "年底",
+          "trad": "年底",
+          "pinyin": "niándǐ",
+          "hanviet": "niên để",
+          "meaning": "Cuối năm",
+          "trap": "Khẩu ngữ đời thường nhất. Khác 年末 (văn viết, tài chính; trái 年初) và 年终 (tổng kết, thưởng: 年终奖)."
+        },
+        {
+          "word": "整理",
+          "trad": "整理",
+          "pinyin": "zhěnglǐ",
+          "hanviet": "chỉnh lý",
+          "meaning": "Sắp xếp, dọn gọn, chỉnh lý",
+          "trap": "Xếp ngăn nắp, có hệ thống (dùng được cho 笔记, 思路). Khác 打扫 (quét lau bụi bẩn) và 收拾 (gom cất khẩu ngữ; còn nghĩa xử lý/dạy dỗ)."
+        },
+        {
+          "word": "聚会",
+          "trad": "聚會",
+          "pinyin": "jùhuì",
+          "hanviet": "tụ hội",
+          "meaning": "Buổi tụ họp, gặp mặt",
+          "trap": "Tụ tập giao lưu chung (không bắt buộc ăn uống). Khác 聚餐 (bắt buộc ăn liên hoan) và 会议 (họp công sở)."
+        },
+        {
+          "word": "毛衣",
+          "trad": "毛衣",
+          "pinyin": "máoyī",
+          "hanviet": "mao y",
+          "meaning": "Áo len",
+          "trap": "Áo len dệt sợi dày; lượng từ 件. Khác 卫衣 (áo nỉ/hoodie) và 线衣 (áo dệt kim mỏng mặc lót)."
+        },
+        {
+          "word": "外套",
+          "trad": "外套",
+          "pinyin": "wàitào",
+          "hanviet": "ngoại sáo",
+          "meaning": "Áo khoác (nói chung)",
+          "twNote": "Áo phao: Đài chuộng 羽絨外套, Đại Lục chuộng 羽绒服",
+          "trap": "Bao trùm áo gió, jean, blazer, áo dày; lượng từ 件. Khác 大衣 (dáng dài dày kiểu măng tô/dạ) và 上衣 (áo thân trên nói chung)."
+        },
+        {
+          "word": "亲戚",
+          "trad": "親戚",
+          "pinyin": "qīnqi",
+          "hanviet": "thân thích",
+          "meaning": "Họ hàng, bà con",
+          "trap": "戚 đọc thanh nhẹ qi. Chỉ cô dì chú bác, họ hàng bên ngoài — không gọi bố mẹ ruột/vợ con là 亲戚 (dùng 家人 hoặc 亲人)."
+        },
+        {
+          "word": "聚餐",
+          "trad": "聚餐",
+          "pinyin": "jùcān",
+          "hanviet": "tụ xan",
+          "meaning": "Ăn uống tụ tập, liên hoan",
+          "twNote": "Tất niên công ty: Đại Lục gọi 年会, Đài Loan gọi 吃尾牙",
+          "trap": "Động từ ly hợp: không mang tân ngữ trực tiếp (cấm 聚餐火锅); chèn số lượng phải tách 聚个餐 / 聚了一次餐."
+        },
+        {
+          "word": "挂",
+          "trad": "掛",
+          "pinyin": "guà",
+          "hanviet": "quải",
+          "meaning": "Treo, móc lên; gác/cúp máy",
+          "twNote": "Rớt môn: Đại Lục gọi 挂科, Đài Loan gọi 被當",
+          "trap": "Treo lơ lửng bằng móc, đinh, dây. Khác 放 (đặt mặt phẳng) và 搭 (vắt ngang). Nghĩa bóng: 挂号 (lấy số khám bệnh), 挂电话 (cúp máy)."
+        },
+        {
+          "word": "擦",
+          "trad": "擦",
+          "pinyin": "cā",
+          "hanviet": "sát",
+          "meaning": "Lau, chùi, cọ xát",
+          "twNote": "Cục tẩy: Đài Loan gọi 橡皮擦, Đại Lục gọi 橡皮",
+          "trap": "Lau bề mặt khô/hơi ẩm có lực cọ. Khác 洗 (rửa/giặt ngập nước) và 抹 (mā - quệt nhẹ khăn ẩm; mǒ - bôi/phết kem)."
+        },
+        {
+          "word": "聚",
+          "trad": "聚",
+          "pinyin": "jù",
+          "hanviet": "tụ",
+          "meaning": "Tụ họp, tập hợp lại",
+          "trap": "Tụ lại tự nhiên, tình cảm (聚在一起). Khác 集合 (tập trung có tổ chức, điểm danh) và 凑 (chụm góp cho đủ như 凑钱)."
+        },
+        {
+          "word": "剩",
+          "trad": "剩",
+          "pinyin": "shèng",
+          "hanviet": "thặng",
+          "meaning": "Còn lại, thừa lại",
+          "twNote": "Trai/gái ế: Đại Lục dùng 剩男/剩女, Đài Loan chuộng 敗犬",
+          "trap": "Còn sót bị động sau khi tiêu/ăn. Khác 留 (chủ động chừa/để dành) và 余 (văn viết, tài chính: 余额)."
+        },
+        {
+          "word": "任务",
+          "trad": "任務",
+          "pinyin": "rènwu",
+          "hanviet": "nhiệm vụ",
+          "twNote": "Đài: rènwù",
+          "meaning": "Nhiệm vụ, đầu việc được giao",
+          "trap": "Đầu việc/chỉ tiêu có deadline giao xuống (完成任务). Khác 工作 (nghề nghiệp, việc làm chung) và 活儿 (việc chân tay khẩu ngữ)."
+        },
+        {
+          "word": "眼镜",
+          "trad": "眼鏡",
+          "pinyin": "yǎnjìng",
+          "hanviet": "nhãn kính",
+          "meaning": "Kính (mắt)",
+          "trap": "Khác 眼睛 (yǎnjing - thanh nhẹ, bộ 目 - con mắt thịt) và 镜子 (gương soi). Động từ 戴 (cấm 穿), lượng từ 副."
+        },
+        {
+          "word": "加上",
+          "trad": "加上",
+          "pinyin": "jiāshàng",
+          "hanviet": "gia thượng",
+          "meaning": "Thêm vào đó, cộng thêm",
+          "trap": "Ghép 2 lý do thực tế chốt kết quả hoặc cộng số (三加上五). Khác 而且 (tăng cấp ý khen/chê) và 还有 (liệt kê rời rạc)."
+        },
+        {
+          "word": "肯定",
+          "trad": "肯定",
+          "pinyin": "kěndìng",
+          "hanviet": "khẳng định",
+          "meaning": "Chắc chắn; khẳng định, công nhận",
+          "trap": "Vừa là phó từ phỏng đoán chắc chắn, vừa là động/tính từ (得到肯定, 肯定句). Khác 一定 (nhấn ý chí/bắt buộc)."
+        },
+        {
+          "word": "活儿",
+          "trad": "活兒",
+          "pinyin": "huór",
+          "hanviet": "hoạt nhi",
+          "meaning": "Việc chân tay, việc vặt; thành phẩm",
+          "twNote": "Khẩu ngữ Đại Lục (nhất là miền Bắc); Đài Loan ít dùng, thay bằng 工作/事情/雜事",
+          "trap": "Đọc uốn lưỡi 1 âm tiết huór. Không dùng khi phỏng vấn văn phòng thay cho 工作."
+        }
+      ],
+      "grammarPoints": [
+        {
+          "pattern": "聚 + 数量/了 + 餐 (động từ ly hợp)",
+          "meaning": "Đi ăn liên hoan một bữa / ăn liên hoan rồi",
+          "rule": "聚餐 là động từ ly hợp, không mang tân ngữ trực tiếp phía sau và không chèn 了/số lượng sau cả cụm; phải tách thành 聚个餐 / 聚了一次餐.",
+          "trap": "Nói sai kiểu 聚餐火锅 hoặc 聚餐了一次."
+        },
+        {
+          "pattern": "……，加上……，所以……",
+          "meaning": "..., cộng thêm ..., cho nên ...",
+          "rule": "Nối hai lý do thực tế độc lập với nhau ở vế trước để chốt ra kết quả hợp lý ở vế sau (có thể thêm 再 trước 加上).",
+          "trap": "Dùng nhầm 而且 để nối hai nguyên nhân rời rạc hoặc cộng phép toán."
+        },
+        {
+          "pattern": "把 + O xác định + V + 在/干净/了",
+          "meaning": "Đem/lấy [tân ngữ xác định] xử lý ra kết quả/đến vị trí...",
+          "rule": "Trạng ngữ (như 先, 马上, 不小心) đứng trước 把; tân ngữ phải xác định; động từ bắt buộc có thành phần kết quả, vị trí hoặc 了 phía sau.",
+          "trap": "Đặt phó từ sau 把 hoặc bỏ quên bổ ngữ kết quả/vị trí phía sau động từ."
+        }
+      ],
+      "passages": [
+        {
+          "id": "p1",
+          "title": "阅读短文：年底的一天",
+          "text": "年底到了，公司里的业务越来越多，小王每天都要加班才能完成任务。还好他心里有底，觉得老板的建议很中肯，只要把工作资料彻底整理好，今年的年终奖肯定没问题。\n周五下班前，经理还当着大家的面表扬了小王，他终于得到了肯定，开心极了。回到家后，妈妈正在干家务活儿，叫他先脱下厚外套挂在门后面，再把眼镜摘下来擦干净。\n外面风很大，小王穿了一件厚毛衣，戴上手套，去参加同学聚会。大家一边喝茶一边聊天儿，还约好下个月一起去餐厅吃自助餐、聚个餐。聊到很晚回家，桌上还剩一点儿菜。刚吃完，远房亲戚打来电话问他过年什么时候去走亲戚。小王怕母亲着急，连忙说：“别挂，我这就和妈妈商量！”",
+          "vocabNotes": [
+            [
+              "业务",
+              "nghiệp vụ, công việc kinh doanh"
+            ],
+            [
+              "加班",
+              "tăng ca"
+            ],
+            [
+              "心里有底",
+              "trong lòng nắm chắc"
+            ],
+            [
+              "中肯",
+              "xác đáng, trúng đích"
+            ],
+            [
+              "彻底",
+              "triệt để"
+            ],
+            [
+              "年终奖",
+              "thưởng cuối năm"
+            ],
+            [
+              "当着大家的面",
+              "trước mặt mọi người"
+            ],
+            [
+              "表扬",
+              "khen ngợi"
+            ],
+            [
+              "摘",
+              "tháo ra (kính, mũ)"
+            ],
+            [
+              "手套",
+              "găng tay"
+            ],
+            [
+              "自助餐",
+              "buffet, tiệc tự chọn"
+            ],
+            [
+              "远房亲戚",
+              "họ hàng xa"
+            ],
+            [
+              "走亲戚",
+              "đi thăm, chúc Tết họ hàng"
+            ],
+            [
+              "商量",
+              "bàn bạc"
+            ]
+          ],
+          "analysisVi": "Mạch văn đi theo trình tự thời gian của một ngày cuối năm: (1) ở công ty hoàn thành nhiệm vụ, được sếp công nhận; (2) về nhà cởi treo áo khoác, lau kính; (3) đi họp lớp hẹn ăn buffet liên hoan tháng sau; (4) về nhà còn ít đồ ăn thừa và nghe điện thoại họ hàng xa hẹn chúc Tết."
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "part": 1,
+          "partTitle": "Phần 1: Khởi động & Khử ảo giác",
+          "target": "vocab",
+          "type": "mcq",
+          "prompt": "我每天看书都要戴这一副______，不然______很快就会累。",
+          "options": [
+            "眼睛 / 眼镜",
+            "眼镜 / 眼睛",
+            "镜子 / 眼睛",
+            "眼镜 / 镜子"
+          ],
+          "answer": 1,
+          "trapTag": "Nhầm thanh điệu & bộ thủ 眼镜 vs 眼睛 vs 镜子",
+          "vocabNotes": [
+            [
+              "一副",
+              "một cặp/chiếc (lượng từ kính)"
+            ],
+            [
+              "戴",
+              "đeo (phụ kiện)"
+            ],
+            [
+              "不然",
+              "nếu không thì"
+            ]
+          ],
+          "hintZh": "第一空搭配量词“一副”和动词“戴”，第二空表示会感到疲劳的身体器官。",
+          "hintVi": "Ô 1 đi với động từ 戴 và lượng từ 一副; ô 2 là bộ phận cơ thể có thể bị mỏi.",
+          "expZh": "戴的是一副眼镜（金字旁），会累的是眼睛（目字旁，轻声）。",
+          "expVi": "Thứ đeo được (戴) và đi với lượng từ 一副 là cặp kính (眼镜, bộ 金); bộ phận cơ thể bị mỏi là con mắt (眼睛, bộ 目, thanh nhẹ), nên B đúng duy nhất.",
+          "whyWrong": "A đảo ngược con mắt thịt và cặp kính; C dùng 镜子 (gương soi) không đi với động từ 戴 hay lượng từ 一副; D đặt 镜子 vào vị trí bộ phận biết mỏi.",
+          "memoryHook": "Có 钅 (kim loại) = kính mắt (yǎnjìng); có 目 (con mắt) = mắt thịt (yǎnjing)."
+        },
+        {
+          "id": 2,
+          "part": 1,
+          "partTitle": "Phần 1: Khởi động & Khử ảo giác",
+          "target": "vocab",
+          "type": "tf",
+          "prompt": "过年的时候，我要回家看我的亲戚——爸爸和妈妈。",
+          "answer": false,
+          "correctionZh": "过年的时候，我要回家看我的家人——爸爸和妈妈。",
+          "correctionVi": "爸爸和妈妈 là người ruột thịt trong gia đình hạt nhân nên phải dùng 家人 hoặc 亲人, không dùng 亲戚.",
+          "trapTag": "Phạm vi nghĩa 亲戚 vs 家人/亲人",
+          "vocabNotes": [
+            [
+              "过年",
+              "đón Tết"
+            ]
+          ],
+          "hintZh": "判断“亲戚”一词是否包括父母、配偶、子女等核心家庭成员。",
+          "hintVi": "Xem lại ranh giới nghĩa của 亲戚: có bao gồm bố mẹ ruột sống chung gia đình hạt nhân hay không.",
+          "expZh": "“亲戚”指姑姑、叔叔、表兄弟等旁系或姻亲，父母通常称为“家人”或“亲人”。",
+          "expVi": "亲戚 chỉ họ hàng bên ngoài (cô dì chú bác, anh chị em họ...), không dùng để gọi bố mẹ đẻ của mình. Câu đúng phải thay bằng 家人 hoặc 亲人.",
+          "whyWrong": "Lỗi mở rộng nghĩa theo tiếng Việt ('người thân') rồi dịch thô cả bố mẹ đẻ sang 亲戚.",
+          "memoryHook": "Bố mẹ vợ con = 家人/亲人; cô dì chú bác = 亲戚."
+        },
+        {
+          "id": 3,
+          "part": 1,
+          "partTitle": "Phần 1: Khởi động & Khử ảo giác",
+          "target": "vocab",
+          "type": "tf",
+          "prompt": "她的工作能力很强，今年年底得到了经理的肯定。",
+          "answer": true,
+          "trapTag": "Cách dùng mở rộng 肯定 (danh từ/động từ)",
+          "vocabNotes": [
+            [
+              "能力",
+              "năng lực"
+            ],
+            [
+              "经理",
+              "giám đốc, quản lý"
+            ]
+          ],
+          "hintZh": "检查“肯定”在“得到……”后面作宾语时是否符合现代汉语习惯。",
+          "hintVi": "Kiểm tra xem 肯定 có thể đứng sau 得到 để làm danh từ chỉ sự công nhận hay không.",
+          "expZh": "“肯定”除了作副词表示“一定、必然”，还可作动词或名词表示认可、赞许，“得到肯定”是常用搭配。",
+          "expVi": "Câu hoàn toàn đúng: ngoài nghĩa phó từ 'chắc chắn', 肯定 còn mang nghĩa 'công nhận, đánh giá cao' và tạo cụm cố định 得到肯定. 一定 không dùng được theo cách này.",
+          "whyWrong": "Nhiều người học tưởng 肯定 chỉ là phó từ giống 一定 nên nhầm rằng 得到肯定 là sai ngữ pháp.",
+          "memoryHook": "一定 = bắt buộc/ý chí; 肯定 = vừa 'chắc kèo', vừa 'công nhận'."
+        },
+        {
+          "id": 4,
+          "part": 1,
+          "partTitle": "Phần 1: Khởi động & Khử ảo giác",
+          "target": "vocab",
+          "type": "match",
+          "prompt": "将下列动词与最常用的宾语进行正确配对。",
+          "left": [
+            "整理",
+            "擦",
+            "挂",
+            "完成"
+          ],
+          "right": [
+            "外套",
+            "任务",
+            "笔记",
+            "桌子"
+          ],
+          "answer": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "trapTag": "Collocation động từ – tân ngữ cơ bản",
+          "vocabNotes": [
+            [
+              "笔记",
+              "ghi chép, vở ghi"
+            ]
+          ],
+          "hintZh": "注意四个动词分别对应的典型动作对象：理顺条理、用力拭擦、悬吊衣物、实现指标。",
+          "hintVi": "Nối theo đúng bản chất hành động: sắp xếp hệ thống, lau chùi bề mặt, treo lên móc, hoàn thành chỉ tiêu.",
+          "expZh": "整理笔记、擦桌子、挂外套、完成任务。",
+          "expVi": "Các cặp collocation chuẩn: 整理笔记 (sắp xếp lại vở ghi), 擦桌子 (lau bàn), 挂外套 (treo áo khoác), 完成任务 (hoàn thành nhiệm vụ).",
+          "whyWrong": "Hay ghép chéo 擦 với 笔记 hoặc 挂 với 桌子 do không nắm rõ đối tượng đặc thù của từng động từ.",
+          "memoryHook": "整理 -> 笔记/房间; 擦 -> 桌子/眼镜; 挂 -> 外套; 完成 -> 任务."
+        },
+        {
+          "id": 5,
+          "part": 1,
+          "partTitle": "Phần 1: Khởi động & Khử ảo giác",
+          "target": "vocab",
+          "type": "mcq",
+          "prompt": "今天风很大，她里面穿了一件厚______，外面又穿了一件长______。",
+          "options": [
+            "毛衣 / 大衣",
+            "卫衣 / 毛衣",
+            "大衣 / 毛衣",
+            "外套 / 睡衣"
+          ],
+          "answer": 0,
+          "trapTag": "Phân biệt trang phục mùa lạnh 毛衣, 大衣, 外套, 卫衣, 睡衣",
+          "vocabNotes": [
+            [
+              "厚",
+              "dày"
+            ],
+            [
+              "长",
+              "dài"
+            ]
+          ],
+          "hintZh": "留意“里面穿”和“外面穿……长”两个提示，匹配正确的穿衣层次。",
+          "hintVi": "Soi hai manh mối 'mặc bên trong' và 'mặc dáng dài bên ngoài' để chọn đúng thứ tự lớp áo.",
+          "expZh": "毛衣穿在里面保暖，长款大衣穿在最外面挡风，符合冬季叠穿逻辑，因此A正确。",
+          "expVi": "Trời gió to, bên trong mặc áo len dày (厚毛衣), bên ngoài khoác áo dạ/măng tô dáng dài (长大衣) là tự nhiên và đúng nghĩa từ vựng nhất, nên A đúng.",
+          "whyWrong": "B ngược lớp vì không ai mặc áo len bên ngoài áo nỉ hoodie; C ngược hoàn toàn áo măng tô ở trong áo len ở ngoài; D vô lý khi mặc đồ ngủ (睡衣) ra ngoài áo khoác.",
+          "memoryHook": "Trong: 毛衣 (áo len) / 线衣 (dệt kim mỏng); ngoài dài dày: 大衣; áo khoác chung: 外套."
+        },
+        {
+          "id": 6,
+          "part": 1,
+          "partTitle": "Phần 1: Khởi động & Khử ảo giác",
+          "target": "vocab",
+          "type": "mcq",
+          "prompt": "公司每年______都会发______，所以十二月大家都特别忙。",
+          "options": [
+            "年初 / 奖金",
+            "月中 / 年终奖",
+            "月初 / 奖金",
+            "年底 / 年终奖"
+          ],
+          "answer": 3,
+          "trapTag": "Từ mở rộng họ 年/底 (年底, 年初, 年终奖)",
+          "vocabNotes": [
+            [
+              "发",
+              "phát, chi trả"
+            ],
+            [
+              "奖金",
+              "tiền thưởng"
+            ]
+          ],
+          "hintZh": "结合后半句提到的月份“十二月”，锁定对应的时间词与奖励名称。",
+          "hintVi": "Bám vào mốc thời gian tháng 12 ở vế sau để chọn đúng từ chỉ thời điểm và khoản tiền thưởng cuối năm.",
+          "expZh": "十二月是一年的末尾（年底），此时发放的奖金叫“年终奖”，因此D正确。",
+          "expVi": "Tháng 12 là cuối năm (年底), khoản thưởng phát vào dịp này gọi cố định là 年终奖 (thưởng cuối năm), nên D đúng duy nhất.",
+          "whyWrong": "A dùng 年初 (đầu năm) trái với mốc tháng 12; B dùng 月中 (giữa tháng) không khớp với 年终奖; C dùng 月初 (đầu tháng) cũng sai thời điểm.",
+          "memoryHook": "年初 = đầu năm; 年中 = giữa năm; 年底 (khẩu ngữ) / 年终奖 (thưởng cuối năm)."
+        },
+        {
+          "id": 7,
+          "part": 2,
+          "partTitle": "Phần 2: Phẫu thuật điểm mù (Đồng nghĩa & Bẫy ngữ pháp)",
+          "target": "vocab",
+          "type": "mcq",
+          "prompt": "考试前，他花了一个晚上把笔记本和自己的思路都______了一遍。",
+          "options": [
+            "打扫",
+            "擦",
+            "整理",
+            "收拾"
+          ],
+          "answer": 2,
+          "trapTag": "Phân biệt 整理 vs 打扫 vs 收拾",
+          "vocabNotes": [
+            [
+              "笔记本",
+              "vở ghi chép"
+            ],
+            [
+              "思路",
+              "mạch suy nghĩ"
+            ],
+            [
+              "遍",
+              "lượt, lần (từ đầu đến cuối)"
+            ]
+          ],
+          "hintZh": "注意宾语既包括学习资料，也包括抽象的思维顺序。",
+          "hintVi": "Chú ý tân ngữ vừa là tài liệu ghi chép vừa là khái niệm trừu tượng (mạch tư duy), chọn động từ phù hợp cho cả hai.",
+          "expZh": "“整理”既可用于具体物品归类，也可用于“整理笔记、整理思路”等抽象对象，因此C正确。",
+          "expVi": "Chỉ có 整理 mới kết hợp chuẩn với cả 笔记本 lẫn đối tượng trừu tượng 思路 (hệ thống lại mạch suy nghĩ), nên C đúng duy nhất.",
+          "whyWrong": "A 打扫 chỉ dùng quét lau bụi bẩn vật lý (phòng, sân); B 擦 là lau chùi bề mặt đồ vật; D 收拾 thiên về gom cất đồ đạc khẩu ngữ hoặc nghĩa 'xử lý ai đó', không đi với 思路.",
+          "memoryHook": "Bẩn -> 打扫 (quét lau); Bừa/trừu tượng (笔记, 思路) -> 整理."
+        },
+        {
+          "id": 8,
+          "part": 2,
+          "partTitle": "Phần 2: Phẫu thuật điểm mù (Đồng nghĩa & Bẫy ngữ pháp)",
+          "target": "vocab",
+          "type": "mcq",
+          "prompt": "进门以后，请把外套______在门后面的钩子上，别随手扔床上。",
+          "options": [
+            "挂",
+            "放",
+            "擦",
+            "留"
+          ],
+          "answer": 0,
+          "trapTag": "Phân biệt 挂 vs 放 vs 留",
+          "vocabNotes": [
+            [
+              "钩子",
+              "cái móc"
+            ],
+            [
+              "随手",
+              "tiện tay"
+            ],
+            [
+              "扔",
+              "vứt, ném"
+            ]
+          ],
+          "hintZh": "看清动作落点是墙后的“钩子”，物体处于悬空状态。",
+          "hintVi": "Chú ý vị trí đặt áo là cái móc phía sau cửa, đồ vật ở trạng thái treo lơ lửng.",
+          "expZh": "用钩子或钉子使衣物悬空固定要用“挂”，因此A正确。",
+          "expVi": "Móc đồ lơ lửng lên móc/đinh bắt buộc dùng 挂 (挂在钩子上), nên A đúng duy nhất.",
+          "whyWrong": "B 放 chỉ hành động đặt đồ lên bề mặt phẳng (bàn, giường, sàn); C 擦 là lau chùi; D 留 là để lại/chừa lại.",
+          "memoryHook": "Móc/đinh lơ lửng -> 挂; mặt phẳng -> 放; vắt ngang -> 搭."
+        },
+        {
+          "id": 9,
+          "part": 2,
+          "partTitle": "Phần 2: Phẫu thuật điểm mù (Đồng nghĩa & Bẫy ngữ pháp)",
+          "target": "vocab",
+          "type": "mcq",
+          "prompt": "他跑完步出了很多汗，立刻拿毛巾把脸______干了。",
+          "options": [
+            "洗",
+            "抹",
+            "挂",
+            "擦"
+          ],
+          "answer": 3,
+          "trapTag": "Phân biệt 擦 vs 洗 vs 抹 + từ mở rộng 毛巾",
+          "vocabNotes": [
+            [
+              "汗",
+              "mồ hôi"
+            ],
+            [
+              "立刻",
+              "lập tức"
+            ],
+            [
+              "毛巾",
+              "khăn mặt"
+            ]
+          ],
+          "hintZh": "注意工具是“毛巾”，目的是把表面的水分弄干。",
+          "hintVi": "Để ý công cụ là khăn mặt (毛巾) và kết quả bổ ngữ 干 (làm khô bề mặt).",
+          "expZh": "用毛巾在皮肤表面来回拭干汗水用“擦干”，因此D正确。",
+          "expVi": "Dùng khăn lau khô mồ hôi trên mặt phải nói 擦干 (擦 đi kèm kết quả 干 rất cố định), nên D đúng duy nhất.",
+          "whyWrong": "A 洗 là rửa ngập nước (không tạo 干 bằng khăn); B 抹 (mā) là quệt nhẹ khăn ẩm trên bàn/tường hoặc bôi kem (mǒ), không nói 抹干脸; C 挂 là treo lên.",
+          "memoryHook": "Khăn/giấy lau khô -> 擦干; ngập nước -> 洗; quệt/bôi -> 抹."
+        },
+        {
+          "id": 10,
+          "part": 2,
+          "partTitle": "Phần 2: Phẫu thuật điểm mù (Đồng nghĩa & Bẫy ngữ pháp)",
+          "target": "vocab",
+          "type": "mcq",
+          "prompt": "晚饭大家吃得很开心，最后桌上只______了一点儿菜，我给你______在冰箱里了。",
+          "options": [
+            "留 / 剩",
+            "剩 / 留",
+            "余 / 剩",
+            "剩 / 余"
+          ],
+          "answer": 1,
+          "trapTag": "Phân biệt 剩 (bị động) vs 留 (chủ động) vs 余",
+          "vocabNotes": [
+            [
+              "冰箱",
+              "tủ lạnh"
+            ]
+          ],
+          "hintZh": "前空指吃完后自然余下的结果，后空指有意识地替别人保存。",
+          "hintVi": "Ô 1 là trạng thái còn sót lại tự nhiên sau bữa ăn; ô 2 là hành động chủ động để dành cho ai.",
+          "expZh": "“剩”强调客观余下，“留”强调主动保留给某人，故前“剩”后“留”，B正确。",
+          "expVi": "Ăn xong tự dư ra một ít dùng 剩 (chỉ còn sót); chủ động cất tủ lạnh để dành cho bạn dùng 留 (给你留在冰箱里), nên B đúng duy nhất.",
+          "whyWrong": "A đảo ngược sắc thái bị động và chủ động; C và D dùng 余 (từ văn viết/tài chính như 余额) không dùng làm động từ khẩu ngữ sinh hoạt như câu này.",
+          "memoryHook": "Tự dư ra (bị động) = 剩; cố tình chừa cho ai (chủ động) = 留."
+        },
+        {
+          "id": 11,
+          "part": 2,
+          "partTitle": "Phần 2: Phẫu thuật điểm mù (Đồng nghĩa & Bẫy ngữ pháp)",
+          "target": "vocab",
+          "type": "mcq",
+          "prompt": "周五晚上我们老同学一起吃火锅，大家很久没见面，所以这场______特别热闹。",
+          "options": [
+            "会议",
+            "餐厅",
+            "聚餐",
+            "误会"
+          ],
+          "answer": 2,
+          "trapTag": "Phân biệt 聚餐 vs 会议 & từ mở rộng 餐厅/误会",
+          "vocabNotes": [
+            [
+              "老同学",
+              "bạn học cũ"
+            ],
+            [
+              "火锅",
+              "lẩu"
+            ],
+            [
+              "热闹",
+              "náo nhiệt, vui vẻ"
+            ]
+          ],
+          "hintZh": "抓住“吃火锅”和“老同学”这两个关键语境词，选出以吃饭为核心的活动名称。",
+          "hintVi": "Bám vào tình huống bạn cũ gặp nhau 'ăn lẩu' để chọn đúng danh từ chỉ buổi gặp có ăn uống.",
+          "expZh": "明确以一起吃饭为核心的集体活动是“聚餐”，因此C正确。",
+          "expVi": "Hoạt động tụ tập bạn cũ nhấn mạnh ăn uống chung (ăn lẩu) là 聚餐, nên C đúng duy nhất.",
+          "whyWrong": "A 会议 là họp hành công sở nghiêm túc; B 餐厅 là danh từ chỉ địa điểm (nhà hàng), không dùng lượng từ 场 với nghĩa buổi gặp náo nhiệt; D 误会 là hiểu lầm.",
+          "memoryHook": "Ăn uống tụ tập = 聚餐; giao lưu nói chung = 聚会; họp sếp = 会议."
+        },
+        {
+          "id": 12,
+          "part": 2,
+          "partTitle": "Phần 2: Phẫu thuật điểm mù (Đồng nghĩa & Bẫy ngữ pháp)",
+          "target": "vocab",
+          "type": "mcq",
+          "prompt": "好久不见了，周末大家有空就来我家______在一起聊聊天儿吧！",
+          "options": [
+            "集合",
+            "聚",
+            "凑",
+            "挂"
+          ],
+          "answer": 1,
+          "trapTag": "Phân biệt 聚 vs 集合 vs 凑 + từ mở rộng 聊天儿",
+          "vocabNotes": [
+            [
+              "有空",
+              "có thời gian rảnh"
+            ],
+            [
+              "聊天儿",
+              "tán gẫu, trò chuyện"
+            ]
+          ],
+          "hintZh": "注意这里表示亲友间轻松自然地团聚，不是军队或学校的组织报到。",
+          "hintVi": "Đây là tụ họp thân mật, tự nhiên ở nhà để trò chuyện, không phải điểm danh có tổ chức hay góp tiền.",
+          "expZh": "亲友自发相聚常说“聚在一起”，因此B正确。",
+          "expVi": "Cụm 聚在一起 dùng cho người thân bạn bè tụ họp tình cảm, tự nhiên, nên B đúng duy nhất.",
+          "whyWrong": "A 集合 dùng khi tập trung có tổ chức/điểm danh (học sinh, quân đội, đi tour); C 凑 là chụm góp cho đủ (凑钱) hoặc chen vào hóng chuyện (凑热闹); D 挂 là treo lên.",
+          "memoryHook": "Tình cảm, vui vẻ -> 聚; điểm danh -> 集合; góp tiền -> 凑."
+        },
+        {
+          "id": 13,
+          "part": 2,
+          "partTitle": "Phần 2: Phẫu thuật điểm mù (Đồng nghĩa & Bẫy ngữ pháp)",
+          "target": "vocab",
+          "type": "fill",
+          "prompt": "妈妈在家里干了一下午的______，先帮我______干净了眼镜，又提醒我冷了要穿上______。",
+          "bank": [
+            "毛衣",
+            "大扫除",
+            "活儿",
+            "擦"
+          ],
+          "answer": [
+            "活儿",
+            "擦",
+            "毛衣"
+          ],
+          "trapTag": "Collocation thực chiến 干活儿, 擦干净, 穿毛衣",
+          "vocabNotes": [
+            [
+              "提醒",
+              "nhắc nhở"
+            ]
+          ],
+          "hintZh": "第一空紧跟在“干”后面，指家务劳动；第二空搭配“干净”；第三空搭配“穿上”。",
+          "hintVi": "Ô 1 là việc nhà đi với động từ 干; ô 2 là động tác lau chùi đi với 干净; ô 3 là trang phục giữ ấm mặc bên trong.",
+          "expZh": "干活儿、擦干净眼镜、穿上毛衣均为日常高频搭配。",
+          "expVi": "Các cụm tự nhiên: 干……活儿 (làm việc chân tay/việc nhà), 擦干净眼镜 (lau sạch kính), 穿上毛衣 (mặc áo len vào).",
+          "whyWrong": "大扫除 đi với 进行/做/搞 (không nói 干大扫除); nếu đổi vị trí giữa 擦 và 活儿 sẽ sai từ loại.",
+          "memoryHook": "干 + 活儿 (khẩu ngữ miền Bắc); 擦 + 干净; 穿 + 毛衣."
+        },
+        {
+          "id": 14,
+          "part": 2,
+          "partTitle": "Phần 2: Phẫu thuật điểm mù (Đồng nghĩa & Bẫy ngữ pháp)",
+          "target": "grammar",
+          "type": "error_fix",
+          "prompt": "上周五我们公司一起聚餐了一次。",
+          "errorType": "word-order",
+          "wrongPart": "聚餐了一次",
+          "rightPart": "聚了一次餐",
+          "correctedSentence": "上周五我们公司一起聚了一次餐。",
+          "trapTag": "Động từ ly hợp 聚餐",
+          "vocabNotes": [],
+          "hintZh": "检查“聚餐”是不是离合词，以及“了”和动量词应插在什么位置。",
+          "hintVi": "Kiểm tra xem 聚餐 thuộc loại động từ nào và yếu tố 了 + số lần (一次) phải đặt ở đâu.",
+          "expZh": "“聚餐”是离合词，时态助词“了”和数量词“一次”须插入两字中间，说“聚了一次餐”。",
+          "expVi": "聚餐 là động từ ly hợp (聚 = động từ, 餐 = tân ngữ), nên 了 và 一次 phải chèn vào giữa hai chữ: 聚了一次餐 (tương tự 聚个餐).",
+          "whyWrong": "Nhầm 聚餐 như động từ thường hai âm tiết nên gắn 了 và 一次 ra phía sau cả cụm.",
+          "memoryHook": "聚餐 tách ruột: 聚个餐 / 聚了一次餐 (cấm 聚餐火锅!)."
+        },
+        {
+          "id": 15,
+          "part": 2,
+          "partTitle": "Phần 2: Phẫu thuật điểm mù (Đồng nghĩa & Bẫy ngữ pháp)",
+          "target": "vocab",
+          "type": "error_fix",
+          "prompt": "他今天穿着一副新眼镜来学校。",
+          "errorType": "collocation",
+          "wrongPart": "穿着",
+          "rightPart": "戴着",
+          "correctedSentence": "他今天戴着一副新眼镜来学校。",
+          "trapTag": "Động từ 穿 vs 戴 với 眼镜",
+          "vocabNotes": [
+            [
+              "一副",
+              "một cặp (kính)"
+            ]
+          ],
+          "hintZh": "回忆头部配饰（眼镜、帽子）应搭配哪个动词，而非衣物使用的动词。",
+          "hintVi": "Xem lại động từ chuyên dùng cho phụ kiện đeo (kính, mũ, găng tay) khác với động từ mặc quần áo.",
+          "expZh": "眼镜属于饰品/用具，须用动词“戴”，不能用穿衣物的“穿”。",
+          "expVi": "Kính mắt (眼镜) phải đi với động từ 戴 (đeo), không dùng 穿 (mặc quần áo/giày dép). Đổi 穿着 thành 戴着.",
+          "whyWrong": "Quen dùng 穿 cho mọi đồ mặc/đeo trên người.",
+          "memoryHook": "Quần áo/giày = 穿; kính/mũ/găng tay = 戴."
+        },
+        {
+          "id": 16,
+          "part": 3,
+          "partTitle": "Phần 3: Collocation, Từ mở rộng & Lắp ráp cấu trúc",
+          "target": "vocab",
+          "type": "match",
+          "prompt": "将下列扩展词与其正确的解释或语境连线。",
+          "left": [
+            "手套",
+            "彻底",
+            "隐形眼镜",
+            "义务"
+          ],
+          "right": [
+            "直接戴在眼睛里面的透明镜片",
+            "把整个房间……打扫干净",
+            "冬天出门骑车戴在手上保暖",
+            "每个公民都应该履行的……"
+          ],
+          "answer": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "trapTag": "Kho từ mở rộng họ 套, 底, 镜, 务",
+          "vocabNotes": [
+            [
+              "透明",
+              "trong suốt"
+            ],
+            [
+              "镜片",
+              "tròng kính"
+            ],
+            [
+              "公民",
+              "công dân"
+            ],
+            [
+              "履行",
+              "thực hiện, làm tròn"
+            ]
+          ],
+          "hintZh": "结合每个词里的核心字根（手、底、镜、务）去推断对应的解释。",
+          "hintVi": "Dựa vào chữ gốc trong từng từ ghép (手 = tay, 底 = đến tận đáy, 镜 = thấu kính, 务 = việc phải làm) để nối đúng định nghĩa.",
+          "expZh": "手套（保暖手部）、彻底（全面到底）、隐形眼镜（戴在眼内）、义务（应履行的职责）。",
+          "expVi": "手套 là găng tay; 彻底 là triệt để (tới tận gốc/đáy); 隐形眼镜 là kính áp tròng (ẩn hình); 义务 là nghĩa vụ công dân.",
+          "whyWrong": "Dễ nhầm 义务 (nghĩa vụ) với 服务 (phục vụ) hoặc 彻底 với 整齐 (ngay ngắn).",
+          "memoryHook": "Từ mở rộng học bằng chữ gốc: 手+套, 隐形+眼镜, 彻+底, 义+务."
+        },
+        {
+          "id": 17,
+          "part": 3,
+          "partTitle": "Phần 3: Collocation, Từ mở rộng & Lắp ráp cấu trúc",
+          "target": "vocab",
+          "type": "match",
+          "prompt": "将下列高频习惯搭配及成语与其含义连线。",
+          "left": [
+            "走亲戚",
+            "挂号",
+            "物以类聚",
+            "跌破眼镜"
+          ],
+          "right": [
+            "结果太出乎意料，让人大吃一惊",
+            "过年期间去亲戚家拜年聊天",
+            "去医院看病前先排队取号",
+            "兴趣性格相近的人总爱待在一起"
+          ],
+          "answer": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          "trapTag": "Thành ngữ & Quán dụng ngữ thực chiến",
+          "vocabNotes": [
+            [
+              "出乎意料",
+              "nằm ngoài dự đoán"
+            ],
+            [
+              "拜年",
+              "chúc Tết"
+            ],
+            [
+              "取号",
+              "lấy số thứ tự"
+            ]
+          ],
+          "hintZh": "留意字面动作背后的引申义：比如“跌破”表示惊讶程度，“类”表示同类。",
+          "hintVi": "Để ý nghĩa bóng đằng sau mặt chữ: 跌破 gợi độ sốc bất ngờ, 类 gợi cùng nhóm/cùng loại.",
+          "expZh": "走亲戚（拜年）、挂号（医院取号）、物以类聚（同类相聚）、跌破眼镜（非常吃惊）。",
+          "expVi": "走亲戚 = đi thăm/chúc Tết họ hàng; 挂号 = lấy số khám bệnh (hoặc thư bảo đảm); 物以类聚 = ngưu tầm ngưu, mã tầm mã; 跌破眼镜 = sốc rớt cả kính.",
+          "whyWrong": "Hay hiểu 挂号 chỉ nghĩa treo biển số hoặc dịch đen 跌破眼镜 thành làm rơi vỡ kính thật.",
+          "memoryHook": "挂号 = khám bệnh/bưu điện; 跌破眼镜 = sốc bay kính; 物以类聚 = cùng hệ mới chơi chung."
+        },
+        {
+          "id": 18,
+          "part": 3,
+          "partTitle": "Phần 3: Collocation, Từ mở rộng & Lắp ráp cấu trúc",
+          "target": "vocab",
+          "type": "mcq",
+          "prompt": "你别总是对我这么______，大家都是老朋友了，有什么困难就直接说吧。",
+          "options": [
+            "客套",
+            "套路",
+            "毛病",
+            "外号"
+          ],
+          "answer": 0,
+          "trapTag": "Từ mở rộng họ 外/套, 毛/衣 (客套 vs 套路 vs 毛病 vs 外号)",
+          "vocabNotes": [
+            [
+              "困难",
+              "khó khăn"
+            ]
+          ],
+          "hintZh": "后半句劝对方不要见外、直接开口，需选表达“礼节性拘束”的词。",
+          "hintVi": "Vế sau khuyên bạn bè không cần ngại ngùng, cứ nói thẳng — cần từ chỉ sự xã giao giữ kẽ.",
+          "expZh": "“客套”指过度讲究礼节、说些客气的场面话，符合老朋友劝对方别见外的语境，因此A正确。",
+          "expVi": "客套 nghĩa là khách sáo, giữ kẽ lễ nghi quá mức, cực khớp khi nói với bạn thân, nên A đúng duy nhất.",
+          "whyWrong": "B 套路 nghĩa là chiêu trò, mánh khóe (nghĩa tiêu cực hoặc bài vở); C 毛病 là tật xấu/lỗi hỏng máy móc; D 外号 là biệt danh.",
+          "memoryHook": "客套 = khách sáo lễ nghi; 套路 = chiêu trò/mánh khóe."
+        },
+        {
+          "id": 19,
+          "part": 3,
+          "partTitle": "Phần 3: Collocation, Từ mở rộng & Lắp ráp cấu trúc",
+          "target": "vocab",
+          "type": "mcq",
+          "prompt": "老师虽然没明说，但是他的态度已经______了这个方案，我们现在可以______下周就开始做。",
+          "options": [
+            "否定 / 规定",
+            "不肯 / 决定",
+            "确定 / 否定",
+            "肯定 / 确定"
+          ],
+          "answer": 3,
+          "trapTag": "Từ mở rộng họ 肯/定 (肯定 vs 否定 vs 确定 vs 规定)",
+          "vocabNotes": [
+            [
+              "态度",
+              "thái độ"
+            ],
+            [
+              "方案",
+              "phương án"
+            ]
+          ],
+          "hintZh": "前空与后半句“下周就开始做”在态度上保持一致，后空表示经过确认后明确下来。",
+          "hintVi": "Ô 1 phải cùng chiều tích cực với quyết định bắt tay làm ngay tuần sau; ô 2 chỉ việc chốt xác định rõ ràng.",
+          "expZh": "既然下周就能开始做，说明方案得到了“肯定”（认可），且时间已经“确定”（明确），因此D正确。",
+          "expVi": "Thái độ của thầy đã công nhận/tán thành phương án (肯定) nên giờ có thể xác định chắc chắn (确定) tuần sau bắt đầu triển khai, nên D đúng duy nhất.",
+          "whyWrong": "A 否定 (phủ định/bác bỏ) ngược với việc bắt đầu làm ngay tuần sau; B 不肯 là từ chối, không làm động từ mang tân ngữ kiểu 态度不肯了这个方案; C đảo nghĩa hoàn toàn khi đặt 否定 sau 可以.",
+          "memoryHook": "肯定 (công nhận) ↔ 否定 (bác bỏ); 确定 = chốt xác nhận rõ ràng."
+        },
+        {
+          "id": 20,
+          "part": 3,
+          "partTitle": "Phần 3: Collocation, Từ mở rộng & Lắp ráp cấu trúc",
+          "target": "vocab",
+          "type": "fill",
+          "prompt": "他主动______了这个项目的负责人，虽然每天都很忙，偶尔还要______，但他还是坚持对团队负起______。",
+          "bank": [
+            "加班",
+            "服务",
+            "责任",
+            "过剩",
+            "担任"
+          ],
+          "answer": [
+            "担任",
+            "加班",
+            "责任"
+          ],
+          "trapTag": "Từ mở rộng họ 任/务, 加/上, 剩 (担任, 加班, 责任)",
+          "vocabNotes": [
+            [
+              "主动",
+              "chủ động"
+            ],
+            [
+              "项目",
+              "dự án"
+            ],
+            [
+              "负责人",
+              "người phụ trách"
+            ],
+            [
+              "偶尔",
+              "thỉnh thoảng"
+            ],
+            [
+              "坚持",
+              "kiên trì"
+            ],
+            [
+              "团队",
+              "đội ngũ"
+            ]
+          ],
+          "hintZh": "第一空是搭配职位名词“负责人”的动词；第二空指下班后继续工作；第三空构成“负起……”固定短语。",
+          "hintVi": "Ô 1 là động từ đi với chức danh 负责人; ô 2 là hoạt động làm thêm giờ; ô 3 tạo thành cụm cố định sau 负起.",
+          "expZh": "担任负责人、加班、负起责任均为规范职场搭配。",
+          "expVi": "担任 (đảm nhiệm chức vụ), 加班 (tăng ca), 负起责任 (chịu/gánh vác trách nhiệm).",
+          "whyWrong": "服务 là động từ phục vụ (không nói 负起服务 hay 服务了负责人); 过剩 nghĩa là dư thừa quá mức (như 产能过剩), hoàn toàn lạc nghĩa.",
+          "memoryHook": "担任 + chức danh; 负起 + 责任; 加班 = tăng ca."
+        },
+        {
+          "id": 21,
+          "part": 3,
+          "partTitle": "Phần 3: Collocation, Từ mở rộng & Lắp ráp cấu trúc",
+          "target": "grammar",
+          "type": "reorder",
+          "prompt": "连词成句：",
+          "tokens": [
+            "我",
+            "所以",
+            "很冷，",
+            "累了，",
+            "不想出门。",
+            "今天",
+            "加上"
+          ],
+          "answer": [
+            5,
+            2,
+            6,
+            0,
+            3,
+            1,
+            4
+          ],
+          "answerText": "今天很冷，加上我累了，所以不想出门。",
+          "trapTag": "Cấu trúc ……，加上……，所以……",
+          "vocabNotes": [
+            [
+              "出门",
+              "ra ngoài"
+            ]
+          ],
+          "hintZh": "先找第一条客观原因（天气），再用衔接词引入第二条原因，最后引出结果。",
+          "hintVi": "Đặt nguyên nhân thứ nhất (thời tiết) lên trước, dùng từ nối bổ sung nguyên nhân thứ hai rồi mới chốt kết quả.",
+          "expZh": "正确语序：今天很冷，加上我累了，所以不想出门。",
+          "expVi": "Khung câu: [lý do 1: 今天很冷]，加上 [lý do 2: 我累了]，所以 [kết quả: 不想出门]。",
+          "whyWrong": "Hay đặt 所以 trước 加上 hoặc ghép sai thứ tự 今天 + 加上.",
+          "memoryHook": "Lý do 1 + ，加上 + lý do 2 + ，所以 + kết quả."
+        },
+        {
+          "id": 22,
+          "part": 3,
+          "partTitle": "Phần 3: Collocation, Từ mở rộng & Lắp ráp cấu trúc",
+          "target": "grammar",
+          "type": "reorder",
+          "prompt": "连词成句：",
+          "tokens": [
+            "挂在了",
+            "把",
+            "厚外套",
+            "她",
+            "脱下来的",
+            "门后面。"
+          ],
+          "answer": [
+            3,
+            1,
+            4,
+            2,
+            0,
+            5
+          ],
+          "answerText": "她把脱下来的厚外套挂在了门后面。",
+          "trapTag": "Câu chữ 把 + định ngữ + 挂在",
+          "vocabNotes": [
+            [
+              "脱下来",
+              "cởi ra"
+            ]
+          ],
+          "hintZh": "先确定主语与“把”字的位置，再理清修饰“厚外套”的定语，最后接动作与处所。",
+          "hintVi": "Xác định chủ ngữ và chữ 把 trước, đặt cụm định ngữ trước danh từ 外套 rồi mới tới động từ 挂在了 và vị trí.",
+          "expZh": "正确语序：她把脱下来的厚外套挂在了门后面。",
+          "expVi": "她(S) 把 脱下来的厚外套(O xác định có định ngữ) 挂在了(V+结果) 门后面(vị trí).",
+          "whyWrong": "Hay tách 脱下来的 ra sau 厚外套 hoặc quên đặt 把 trước cụm danh từ dài.",
+          "memoryHook": "Định ngữ (脱下来的) phải bám sát trước trung tâm ngữ (厚外套)."
+        },
+        {
+          "id": 23,
+          "part": 4,
+          "partTitle": "Phần 4: Ngữ cảnh liên mạch & Đọc hiểu chuyên sâu",
+          "target": "reading",
+          "type": "cloze",
+          "prompt": "马上要过年了，今年 ① ______ 家里事情特别多，我们一边 ② ______ 房间，一边 ③ ______ 桌子和椅子。忙了一下午，厨房里还 ④ ______ 很多没洗的碗。",
+          "bank": [
+            "剩",
+            "擦",
+            "年初",
+            "留",
+            "整理",
+            "年底"
+          ],
+          "answer": [
+            "年底",
+            "整理",
+            "擦",
+            "剩"
+          ],
+          "trapTag": "Phân biệt từ trong đoạn văn liên mạch",
+          "vocabNotes": [
+            [
+              "厨房",
+              "nhà bếp"
+            ],
+            [
+              "碗",
+              "cái bát"
+            ]
+          ],
+          "hintZh": "第①空结合“马上要过年了”判断年末时节；第②③空区分物品归类与表面拭净；第④空表示客观多出来的碗。",
+          "hintVi": "Ô ① bám vào manh mối 'sắp đón Tết' để chọn mốc thời gian; ô ② là sắp xếp phòng ốc, ô ③ là lau bề mặt bàn ghế; ô ④ là trạng thái bị động còn sót lại nhiều bát chưa rửa.",
+          "expZh": "“马上要过年了”对应年底；整理房间、擦桌子、剩很多没洗的碗。",
+          "expVi": "Chuẩn ngữ cảnh và collocation: 马上要过年了 → 今年年底 (cuối năm nay), 整理房间 (dọn phòng), 擦桌子和椅子 (lau bàn ghế), 还剩很多碗 (còn sót lại nhiều bát chưa rửa).",
+          "whyWrong": "年初 là đầu năm mâu thuẫn với '马上要过年了'; 留 mang nghĩa chủ động để dành cho ai nên không hợp với bát bẩn chưa rửa (没洗的碗).",
+          "memoryHook": "Mẹo điền đoạn văn: bám manh mối thời gian (马上要过年) + phân biệt chủ động (留) với bị động (剩)."
+        },
+        {
+          "id": 24,
+          "part": 4,
+          "partTitle": "Phần 4: Ngữ cảnh liên mạch & Đọc hiểu chuyên sâu",
+          "target": "reading",
+          "type": "reading_q",
+          "passageId": "p1",
+          "questionKind": "main_idea",
+          "prompt": "这篇短文主要写了什么？",
+          "options": [
+            "小王辞职后去亲戚家长期居住的故事",
+            "公司老板批评小王没有及时整理资料",
+            "小王在年底忙碌、获得认可并与亲友互动的一天",
+            "小王去商店买毛衣、手套和眼镜的经过"
+          ],
+          "answer": 2,
+          "trapTag": "Bắt ý chính toàn bài đọc",
+          "vocabNotes": [
+            [
+              "辞职",
+              "nghỉ việc"
+            ],
+            [
+              "批评",
+              "phê bình"
+            ],
+            [
+              "互动",
+              "tương tác"
+            ]
+          ],
+          "hintZh": "串联三段内容：公司的任务与表扬、回家后的穿衣整理、晚上的聚会和亲戚电话。",
+          "hintVi": "Gom cả 3 đoạn lại: công việc cuối năm được khen ở công ty, về nhà cởi treo áo và lau kính, tối họp lớp và nhận điện thoại họ hàng.",
+          "expZh": "全文按时间写了年底小王加班完成任务得到肯定、回家与母亲互动、参加聚会以及接听远房亲戚电话的一天，因此C正确。",
+          "expVi": "Căn cứ mạch toàn bài từ “年底到了……每天都要加班……终于得到了肯定” đến “去参加同学聚会……远房亲戚打来电话”: bài kể trọn một ngày cuối năm bận rộn, được công nhận và giao lưu cùng gia đình bạn bè, nên C đúng.",
+          "whyWrong": "A tự bịa chuyện nghỉ việc và chuyển tới nhà họ hàng ở lâu dài; B ngược hẳn nội dung bài (quản lý khen ngợi chứ không phê bình); D tự bịa chuyện đi cửa hàng mua sắm.",
+          "memoryHook": "Ý chính phải bao trùm đủ cả 3 đoạn, loại đáp án chỉ bịa chi tiết lẻ."
+        },
+        {
+          "id": 25,
+          "part": 4,
+          "partTitle": "Phần 4: Ngữ cảnh liên mạch & Đọc hiểu chuyên sâu",
+          "target": "reading",
+          "type": "reading_q",
+          "passageId": "p1",
+          "questionKind": "detail",
+          "prompt": "关于小王周五下午和晚上的活动，下面哪一项与原文一致？",
+          "options": [
+            "他把厚外套挂在了门后面，并擦干净了眼镜",
+            "他和老同学当天晚上就去餐厅吃了自助餐",
+            "他回家时桌上一点儿菜也没有剩下",
+            "远房亲戚告诉他今年过年不用去拜年了"
+          ],
+          "answer": 0,
+          "trapTag": "Bẫy chi tiết thời gian & phủ định ngược",
+          "vocabNotes": [
+            [
+              "一致",
+              "trùng khớp, đúng với"
+            ]
+          ],
+          "hintZh": "逐项回查第二段与第三段的动作细节，尤其留心“下个月”和“还剩一点儿菜”。",
+          "hintVi": "Soi lại từng chi tiết ở đoạn 2 và 3, đặc biệt để ý mốc thời gian 'tháng sau' và lượng thức ăn còn trên bàn.",
+          "expZh": "原文第二段明确写“先脱下厚外套挂在门后面，再把眼镜摘下来擦干净”，因此A正确。",
+          "expVi": "Căn cứ trực tiếp đoạn 2: “先脱下厚外套挂在门后面，再把眼镜摘下来擦干净”, nên A khớp 100%.",
+          "whyWrong": "B sai mốc thời gian vì nguyên văn là “约好下个月一起去餐厅吃自助餐” (hẹn tháng sau chứ không phải tối hôm đó); C ngược văn bản (“还剩一点儿菜”); D sai vì họ hàng gọi hỏi khi nào tới chúc Tết chứ không bảo khỏi đến.",
+          "memoryHook": "Đọc hiểu chi tiết: soi kỹ mốc thời gian (当天 vs 下个月) và phủ định."
+        },
+        {
+          "id": 26,
+          "part": 4,
+          "partTitle": "Phần 4: Ngữ cảnh liên mạch & Đọc hiểu chuyên sâu",
+          "target": "reading",
+          "type": "reading_q",
+          "passageId": "p1",
+          "questionKind": "vocab_in_context",
+          "prompt": "第一段中“小王心里有底”最接近下面哪种意思？",
+          "options": [
+            "小王觉得今年的奖金已经没希望了",
+            "小王对完成工作、拿到奖金很有把握",
+            "小王打算悄悄躲在房间最里面",
+            "小王对老板的建议完全不理解"
+          ],
+          "answer": 1,
+          "trapTag": "Từ mở rộng họ 底 (心里有底) trong ngữ cảnh",
+          "vocabNotes": [
+            [
+              "把握",
+              "sự nắm chắc"
+            ],
+            [
+              "悄悄",
+              "lặng lẽ"
+            ],
+            [
+              "希望",
+              "hy vọng"
+            ]
+          ],
+          "hintZh": "结合后半句“只要把工作资料彻底整理好，今年的年终奖肯定没问题”来判断小王的心理状态。",
+          "hintVi": "Đọc câu ngay sau đó (nhận định thưởng cuối năm chắc chắn không vấn đề gì) để đoán sắc thái cụm từ chỉ tâm lý này.",
+          "expZh": "原文紧接“觉得老板的建议很中肯，只要……今年的年终奖肯定没问题”，可见“心里有底”指心里很有把握、很踏实，因此B正确。",
+          "expVi": "Căn cứ trực tiếp đoạn 1: “只要把工作资料彻底整理好，今年的年终奖肯定没问题” cho thấy Tiểu Vương rất tự tin, nắm chắc tình hình trong lòng, nên B đúng duy nhất.",
+          "whyWrong": "A ngược hoàn toàn với câu “年终奖肯定没问题”; C dịch đen chữ 底 (đáy) thành trốn trong góc phòng; D ngược với “觉得老板的建议很中肯”.",
+          "memoryHook": "心里有底 = trong lòng nắm chắc/yên tâm (đối lập 心里没底 = hoang mang)."
+        },
+        {
+          "id": 27,
+          "part": 4,
+          "partTitle": "Phần 4: Ngữ cảnh liên mạch & Đọc hiểu chuyên sâu",
+          "target": "reading",
+          "type": "reading_q",
+          "passageId": "p1",
+          "questionKind": "inference",
+          "prompt": "根据原文最后一句“小王怕母亲着急，连忙说：‘别挂，我这就和妈妈商量！’”，我们可以推断出什么？",
+          "options": [
+            "小王不喜欢远房亲戚，想马上结束通话",
+            "小王根本不想回家过年",
+            "小王的母亲平时已经不再关心亲戚了",
+            "小王既尊重亲戚，也怕对方先挂断电话而顾虑到母亲的想法"
+          ],
+          "answer": 3,
+          "trapTag": "Suy luận thái độ nhân vật",
+          "vocabNotes": [
+            [
+              "推断",
+              "suy luận"
+            ],
+            [
+              "尊重",
+              "tôn trọng"
+            ],
+            [
+              "顾虑",
+              "quan tâm, để tâm tới"
+            ]
+          ],
+          "hintZh": "从“别挂”与“这就和妈妈商量”两个动作推断小王此刻对待亲戚和母亲的态度。",
+          "hintVi": "Từ phản xạ nói 'đừng cúp máy' và 'bàn ngay với mẹ' để suy ra thái độ của Tiểu Vương đối với cả họ hàng lẫn mẹ.",
+          "expZh": "小王“连忙说：‘别挂，我这就和妈妈商量！’”表明他积极回应亲戚电话，同时在意母亲的安排和情绪，因此D正确。",
+          "expVi": "Căn cứ câu cuối “小王怕母亲着急，连忙说：‘别挂，我这就和妈妈商量！’”: Tiểu Vương vội giữ máy để bàn với mẹ, thể hiện sự chu đáo, tôn trọng cả họ hàng lẫn tâm lý của mẹ, nên D đúng.",
+          "whyWrong": "A ngược hẳn câu “别挂”; B tự bịa chuyện không muốn về quê ăn Tết; C tự suy diễn ngược với việc Tiểu Vương sợ mẹ lo lắng và muốn hỏi ý mẹ.",
+          "memoryHook": "Suy luận phải bám hành động thực tế trong bài (连忙说 + 别挂 + 商量)."
+        },
+        {
+          "id": 28,
+          "part": 4,
+          "partTitle": "Phần 4: Ngữ cảnh liên mạch & Đọc hiểu chuyên sâu",
+          "target": "reading",
+          "type": "reading_q",
+          "passageId": "p1",
+          "questionKind": "structure",
+          "prompt": "这篇文章是按照什么顺序来组织内容的？",
+          "options": [
+            "先写缺点，再写解决办法",
+            "先写明年计划，再回忆去年经历",
+            "按时间先后顺序，从白天公司写到晚上回家和聚会",
+            "按不同城市的空间位置分别介绍"
+          ],
+          "answer": 2,
+          "trapTag": "Cấu trúc mạch văn theo dòng thời gian",
+          "vocabNotes": [
+            [
+              "组织",
+              "tổ chức, sắp xếp"
+            ],
+            [
+              "顺序",
+              "trình tự"
+            ]
+          ],
+          "hintZh": "依次圈出三段里的时间/场景切换词（下班前 → 回到家 → 外面/聊到很晚）。",
+          "hintVi": "Soi các mốc chuyển cảnh ở đầu và giữa 3 đoạn (trước lúc tan làm → về nhà → ra ngoài gặp bạn rồi về muộn).",
+          "expZh": "文章依次使用“周五下班前”“回到家后”“去参加同学聚会”“聊到很晚回家”，是典型的时间先后顺序，因此C正确。",
+          "expVi": "Căn cứ các mốc liên tiếp: “周五下班前” → “回到家后” → “去参加同学聚会” → “聊到很晚回家”: mạch văn triển khai rõ ràng theo trình tự thời gian trong ngày, nên C đúng.",
+          "whyWrong": "A không phải cấu trúc nêu khuyết điểm – giải pháp; B không nhắc tới hồi ức năm ngoái hay kế hoạch cả năm sau; D toàn bộ chỉ xoay quanh 1 thành phố (công ty, nhà, quán trà).",
+          "memoryHook": "Nhận diện cấu trúc: soi các cụm chuyển đoạn như 下班前, 回到家后, 聊到很晚."
+        },
+        {
+          "id": 29,
+          "part": 5,
+          "partTitle": "Phần 5: Biến đổi câu (Active Output & Mini-Boss)",
+          "target": "grammar",
+          "type": "transform",
+          "prompt": "他马上在门后面挂了那件外套。",
+          "requirement": "改写成正确的“把”字句。",
+          "sampleAnswer": "他马上把那件外套挂在了门后面。",
+          "acceptedVariants": [
+            "他马上把那件外套挂在门后面了。",
+            "他马上把那件外套挂在门后面。"
+          ],
+          "keyPoints": [
+            "Giữ trạng ngữ 马上 trước 把",
+            "Đưa tân ngữ xác định 那件外套 lên trước động từ 挂",
+            "Đưa cụm vị trí 在门后面 ra ngay sau 挂 (kèm 了 hoặc 在……后面了)"
+          ],
+          "trapTag": "Chuyển đổi câu chữ 把 với bổ ngữ vị trí 在",
+          "vocabNotes": [
+            [
+              "马上",
+              "ngay lập tức"
+            ]
+          ],
+          "hintZh": "把特定衣物宾语提到“把”后面，同时将表示方位的“在门后面”移到动词之后。",
+          "hintVi": "Đưa tân ngữ xác định ra ngay sau 把, giữ trạng ngữ 马上 đứng trước 把 và chuyển cụm vị trí 在门后面 ra sau động từ 挂.",
+          "expZh": "宾语特定且动作导致位置改变，用“S + 马上 + 把 + 那件外套 + 挂 + 在门后面(了)”。",
+          "expVi": "Cấu trúc 把 nhấn mạnh xử lý làm thay đổi vị trí của chiếc áo khoác xác định: 把 那件外套 挂在了 门后面.",
+          "whyWrong": "Đặt 马上 sau 把 hoặc quên đưa 在门后面 xuống sau động từ 挂.",
+          "memoryHook": "S + trạng ngữ + 把 + O xác định + 挂在 + vị trí (+ 了)."
+        },
+        {
+          "id": 30,
+          "part": 5,
+          "partTitle": "Phần 5: Biến đổi câu (Active Output & Mini-Boss)",
+          "target": "integrated",
+          "type": "transform",
+          "prompt": "今年年底我每天都要加班，任务非常多。我又有点儿感冒。",
+          "requirement": "用“加上……，所以……”把这两句合并成一句话，并在结论中自然用上“肯定”推测自己不能参加部门聚餐。",
+          "sampleAnswer": "今年年底我每天都要加班，任务非常多，加上我又有点儿感冒，所以我肯定不能参加部门聚餐了。",
+          "acceptedVariants": [
+            "今年年底我每天都要加班，任务非常多，再加上又有点儿感冒，所以肯定不能参加部门聚餐了。",
+            "今年年底我每天加班，任务非常多，加上有点儿感冒，所以我肯定去不了部门聚餐。"
+          ],
+          "keyPoints": [
+            "Giữ lý do 1 (今年年底…加班、任务非常多) trước 加上",
+            "Đặt lý do 2 (有点儿感冒) sau 加上 (hoặc 再加上)",
+            "Chốt kết quả sau 所以 có 肯定 + 不能/去不了 + 参加部门聚餐"
+          ],
+          "trapTag": "Mini-Boss tổng hợp 年底 + 加班 + 任务 + 加上 + 肯定 + 部门聚餐",
+          "vocabNotes": [
+            [
+              "感冒",
+              "bị cảm"
+            ]
+          ],
+          "hintZh": "先保留前两个工作压力信息作为原因一，用“加上”连接身体状况作为原因二，最后用“所以……肯定……”引出聚餐结果。",
+          "hintVi": "Giữ thông tin áp lực cuối năm ở vế lý do 1, nối lý do sức khỏe bằng 加上 (hoặc 再加上) rồi dùng 所以 + 肯定 để chốt khả năng không dự liên hoan phòng ban.",
+          "expZh": "两个客观原因用“加上”连接，结果用“所以 + 肯定 + 不能参加部门聚餐”自然收尾。",
+          "expVi": "Mẫu câu Mini-Boss kiểm tra đồng thời 5 điểm: 年底, 加班, 任务, liên từ 加上……所以……, phó từ 肯定 và collocation 部门聚餐.",
+          "whyWrong": "Dùng nhầm 而且 thay cho 加上, hoặc đặt 肯定 sai vị trí (phải đứng trước 不能/去不了), hoặc dùng 会议 thay cho 部门聚餐.",
+          "memoryHook": "Lý do 1 + ，(再)加上 + lý do 2 + ，所以 + S + 肯定 + V!"
+        }
+      ]
+    },
+    "mode": "practice",
+    "viewMode": "focus",
+    "filter": "all",
+    "kindFilter": "all",
+    "retryIds": null,
+    "activeQKey": "11",
+    "questionOrder": null,
+    "navOpen": true,
+    "gradedAll": false,
+    "answers": {
+      "1": 1,
+      "2": false,
+      "3": true,
+      "4": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "5": 1,
+      "6": 3,
+      "7": 2,
+      "8": 0,
+      "9": 1,
+      "10": 1
+    },
+    "checked": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true,
+      "9": true,
+      "10": true
+    },
+    "hintsOpen": {
+      "1": false,
+      "5": true,
+      "7": true,
+      "8": true
+    },
+    "selfGrades": {},
+    "flagged": {
+      "9": true
+    },
+    "collapsedPassages": {}
+  }
+}
